@@ -1,0 +1,6 @@
+00040000 T _start
+00040000 A image_base
+00040034 t boot32.relocate
+00040062 t boot32.pci
+000400c3 t boot32.pageTables
+00040341 t boot32.lowPool

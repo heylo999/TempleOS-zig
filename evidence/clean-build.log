@@ -1,0 +1,86 @@
+mkdir -p build
+/workspace/scratch/toolchain/ziglang/zig build-exe src/extract.zig -O ReleaseSafe -femit-bin=build/extract
+build/extract
+652 files, 645 archives, 645 byte-exact re-encodings
+python3 tools/image.py layout
+kernel 931 relative exports
+compiler 287 relative exports
+(echo 'image_base = 0x40000;'; cat src/link.ld) > build/boot32.ld
+/workspace/scratch/toolchain/ziglang/zig build-exe -O ReleaseSmall -fno-strip -fno-compiler-rt -fno-stack-check -fno-stack-protector -fno-unwind-tables -fno-PIE -mno-red-zone -target x86-freestanding-none -mcpu=i686 --script build/boot32.ld --dep layout -Mroot=src/boot32.zig -Mlayout=build/layout.zig -femit-bin=build/boot32.elf
+objcopy -O binary build/boot32.elf build/boot32.bin
+(echo 'image_base = 0x41000;'; cat src/link.ld) > build/kernel64.ld
+/workspace/scratch/toolchain/ziglang/zig build-exe -O ReleaseSmall -fno-strip -fno-compiler-rt -fno-stack-check -fno-stack-protector -fno-unwind-tables -fno-PIE -mno-red-zone -target x86_64-freestanding-none -mcpu=baseline-mmx-sse-sse2-avx-avx2 --script build/kernel64.ld --dep layout -Mroot=src/kernel64.zig -Mlayout=build/layout.zig -femit-bin=build/kernel64.elf
+objcopy -O binary build/kernel64.elf build/kernel64.bin
+nasm -f bin src/dvd.asm -o build/dvd.bin
+python3 tools/image.py pack
+boot32 991 bytes
+kernel64 13928 bytes
+9b9bdf8baf47328fb859e7ea36dc97cf44ef05a138c5a375a774674d45230db1 build/TempleOS-Zig-partial.iso
+/workspace/scratch/toolchain/ziglang/zig test --dep layout -Mroot=src/tests.zig -Mlayout=build/layout.zig
+1/14 tests.test_0...OK
+2/14 mouse.test.mouse multiplication truncates toward zero...OK
+3/14 names.test.two dots required and contiguous bit sticks...OK
+4/14 cache.test.hash collisions by drive and LRU removal...OK
+5/14 paging.test.2 MiB mapping and additional 4 GiB alias space across table boundaries...OK
+6/14 redsea.test.reject short, invalid and overflowing extents...OK
+7/14 holyc.test.packed IC encoding and ICU24 overhang...OK
+8/14 holyc.test.operator stack preserves non-deref pairs...OK
+9/14 holyc.test.member metadata, inherited member usage and operand class lookup...OK
+10/14 memory.test.split from high end, exact reuse, hash2 and exhaustion...OK
+11/14 sched.test.yield decisions and queue order...OK
+12/14 devices.test.IDT field encoding, scan precedence and PIT truncation...OK
+13/14 display.test.DolDoc delimiters, doubled dollar and raw dollar flag...OK
+14/14 archive.test.resumable expansion keeps partially drained codes across calls...OK
+All 14 tests passed.
+python3 tests/media.py
+652 unchanged files, 304 literal include directives
+All RedSea sectors, boot catalog and original loader prefix identical
+Boot image SHA-256 9b9bdf8baf47328fb859e7ea36dc97cf44ef05a138c5a375a774674d45230db1
+python3 tests/boot.py
+port boot
+levels ['0x0', '0xff', '0x3ff', '0x7ff', '0xfff', '0x1fff', '0x3fff', '0x7fff', '0x1ffff', '0x19ffff']
+port desktop
+port shell
+port holyc
+port tone
+port file
+port archive
+port game
+port move
+port logic
+port gate
+reference boot
+levels ['0x0', '0xff', '0x3ff', '0x7ff', '0xfff', '0x1fff', '0x3fff', '0x1ffff', '0x19ffff']
+reference desktop
+reference shell
+reference holyc
+reference tone
+reference file
+reference archive
+reference game
+reference move
+reference logic
+reference gate
+python3 tests/compare.py
+boot 0 different pixels across full frame, 307200 static pixels checked
+desktop 655 different pixels across full frame, 60480 static pixels checked
+shell 712 different pixels across full frame, 43776 static pixels checked
+holyc 2228 different pixels across full frame, 6016 static pixels checked
+tone 1425 different pixels across full frame, 2432 static pixels checked
+file 2226 different pixels across full frame, 6080 static pixels checked
+archive 1255 different pixels across full frame, 6016 static pixels checked
+game 1475 different pixels across full frame, 96000 static pixels checked
+move 1335 different pixels across full frame, 96000 static pixels checked
+logic 707 different pixels across full frame, 15104 static pixels checked
+gate 610 different pixels across full frame, 19968 static pixels checked
+Paired guest tests passed
+python3 tools/mapping.py
+Kernel 41 Zig bindings, 36 seen in TCG trace
+Missing declaration locations for bound functions: []
+Compiler 34 Zig bindings, 32 seen in TCG trace
+Missing declaration locations for bound functions: []
+python3 tests/smp.py
+reference-smp desktop
+reference {'level': '0x19ffff', 'cpus': 2, 'pools': ['0x1007a8', '0x23ff8000']}
+port-smp desktop
+port {'level': '0x19ffff', 'cpus': 2, 'pools': ['0x1007a8', '0x23ff8000']}

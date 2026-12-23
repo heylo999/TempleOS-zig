@@ -1,0 +1,18 @@
+{
+  "reference": {
+    "level": "0x19ffff",
+    "cpus": 2,
+    "pools": [
+      "0x1007a8",
+      "0x23ff8000"
+    ]
+  },
+  "port": {
+    "level": "0x19ffff",
+    "cpus": 2,
+    "pools": [
+      "0x1007a8",
+      "0x23ff8000"
+    ]
+  }
+}

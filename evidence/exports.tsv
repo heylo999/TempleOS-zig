@@ -1,0 +1,1219 @@
+module	original_export	file_offset	source_declaration	zig_implementation	zig_address	single_cpu_translation
+Kernel	SYS_KERNEL	0x20	Kernel/KStart16.HC#L17			
+Kernel	sys_boot_src	0x24				
+Kernel	SYS_BOOT_SRC	0x24	Kernel/KStart16.HC#L23			
+Kernel	sys_boot_blk	0x28				
+Kernel	SYS_BOOT_BLK	0x28	Kernel/KStart16.HC#L24			
+Kernel	SYS_BOOT_PATCH_TABLE_BASE	0x2c	Kernel/KStart16.HC#L25			
+Kernel	sys_boot_patch_table_base	0x2c				
+Kernel	sys_run_level	0x30				
+Kernel	SYS_RUN_LEVEL	0x30	Kernel/KStart16.HC#L26			
+Kernel	SYS_COMPILE_TIME	0x34				
+Kernel	sys_compile_time	0x34				
+Kernel	mem_boot_base	0x3c				
+Kernel	MEM_BOOT_BASE	0x3c	Kernel/KStart16.HC#L30			
+Kernel	MEM_E801	0x40	Kernel/KStart16.HC#L31			
+Kernel	MEM_E820	0x44	Kernel/KStart16.HC#L32			
+Kernel	MEM_PHYSICAL_SPACE	0x404	Kernel/KStart16.HC#L33			
+Kernel	mem_physical_space	0x404				
+Kernel	SYS_GDT_PTR	0x40c	Kernel/KStart16.HC#L34			
+Kernel	sys_pci_busses	0x416				
+Kernel	SYS_PCI_BUSES	0x416	Kernel/KStart16.HC#L36			
+Kernel	sys_gdt	0x420				
+Kernel	SYS_GDT	0x420	Kernel/KStart16.HC#L39			
+Kernel	CORE0_16BIT_INIT	0x14a0	Kernel/KStart16.HC#L55			
+Kernel	MEM_HEAP_BASE	0x1640	Kernel/KStart32.HC#L6			
+Kernel	mem_heap_base	0x1640				
+Kernel	mem_heap_limit	0x1648				
+Kernel	MEM_HEAP_LIMIT	0x1648	Kernel/KStart32.HC#L7			
+Kernel	mem_page_size	0x1650				
+Kernel	MEM_PAGE_SIZE	0x1650	Kernel/KStart32.HC#L8			
+Kernel	mem_mapped_space	0x1658				
+Kernel	MEM_MAPPED_SPACE	0x1658	Kernel/KStart32.HC#L9			
+Kernel	MEM_2MEG_NUM	0x1660	Kernel/KStart32.HC#L10			
+Kernel	MEM_1GIG_NUM	0x1668	Kernel/KStart32.HC#L11			
+Kernel	MEM_512GIG_NUM	0x1670	Kernel/KStart32.HC#L12			
+Kernel	MEM_PML2	0x1678	Kernel/KStart32.HC#L13			
+Kernel	MEM_PML3	0x1680	Kernel/KStart32.HC#L14			
+Kernel	MEM_PML4	0x1688	Kernel/KStart32.HC#L15			
+Kernel	SYS_MEM_INIT_FLAG	0x1690				
+Kernel	sys_mem_init_flag	0x1690				
+Kernel	SYS_MEM_INIT_VAL	0x1691				
+Kernel	sys_mem_init_val	0x1691				
+Kernel	sys_heap_init_flag	0x1692				
+Kernel	SYS_HEAP_INIT_FLAG	0x1692				
+Kernel	sys_heap_init_val	0x1693				
+Kernel	SYS_HEAP_INIT_VAL	0x1693				
+Kernel	SYS_VAR_INIT_FLAG	0x1694				
+Kernel	sys_var_init_flag	0x1694				
+Kernel	sys_var_init_val	0x1695				
+Kernel	SYS_VAR_INIT_VAL	0x1695				
+Kernel	SYS_STAFF_MODE_FLAG	0x1696				
+Kernel	sys_staff_mode_flag	0x1696				
+Kernel	SYS_HEAP_DBG_FLAG	0x1697	Kernel/KStart32.HC#L31			
+Kernel	sys_heap_dbg	0x1697				
+Kernel	sys_ctrl_alt_flags	0x1698				
+Kernel	SYS_CTRL_ALT_FLAGS	0x1698	Kernel/KStart32.HC#L34			
+Kernel	SYS_EXTERN_TABLE	0x16a0	Kernel/KStart32.HC#L35			
+Kernel	ext	0x16a0				
+Kernel	sys_code_bp	0x16a8				
+Kernel	SYS_CODE_BP	0x16a8	Kernel/KStart32.HC#L37			
+Kernel	sys_data_bp	0x16b0				
+Kernel	SYS_DATA_BP	0x16b0	Kernel/KStart32.HC#L38			
+Kernel	SYS_PROGRESS1	0x16b8	Kernel/KStart32.HC#L41			
+Kernel	sys_progresses	0x16b8				
+Kernel	SYS_PROGRESSES	0x16b8	Kernel/KStart32.HC#L40			
+Kernel	progress1	0x16b8				
+Kernel	SYS_PROGRESS1_MAX	0x16c0	Kernel/KStart32.HC#L42			
+Kernel	progress1_max	0x16c0				
+Kernel	progress1_t0	0x16c8				
+Kernel	SYS_PROGRESS1_T0	0x16c8	Kernel/KStart32.HC#L43			
+Kernel	progress1_tf	0x16d0				
+Kernel	SYS_PROGRESS1_TF	0x16d0	Kernel/KStart32.HC#L44			
+Kernel	SYS_PROGRESS1_DESC	0x16d8	Kernel/KStart32.HC#L45			
+Kernel	progress1_desc	0x16d8				
+Kernel	SYS_PROGRESS2	0x1708	Kernel/KStart32.HC#L46			
+Kernel	progress2	0x1708				
+Kernel	SYS_PROGRESS2_MAX	0x1710	Kernel/KStart32.HC#L47			
+Kernel	progress2_max	0x1710				
+Kernel	progress2_t0	0x1718				
+Kernel	SYS_PROGRESS2_T0	0x1718	Kernel/KStart32.HC#L48			
+Kernel	progress2_tf	0x1720				
+Kernel	SYS_PROGRESS2_TF	0x1720	Kernel/KStart32.HC#L49			
+Kernel	SYS_PROGRESS2_DESC	0x1728	Kernel/KStart32.HC#L50			
+Kernel	progress2_desc	0x1728				
+Kernel	SYS_PROGRESS3	0x1758	Kernel/KStart32.HC#L51			
+Kernel	progress3	0x1758				
+Kernel	SYS_PROGRESS3_MAX	0x1760	Kernel/KStart32.HC#L52			
+Kernel	progress3_max	0x1760				
+Kernel	progress3_t0	0x1768				
+Kernel	SYS_PROGRESS3_T0	0x1768	Kernel/KStart32.HC#L53			
+Kernel	progress3_tf	0x1770				
+Kernel	SYS_PROGRESS3_TF	0x1770	Kernel/KStart32.HC#L54			
+Kernel	SYS_PROGRESS3_DESC	0x1778	Kernel/KStart32.HC#L55			
+Kernel	progress3_desc	0x1778				
+Kernel	SYS_PROGRESS4	0x17a8	Kernel/KStart32.HC#L56			
+Kernel	progress4	0x17a8				
+Kernel	SYS_PROGRESS4_MAX	0x17b0	Kernel/KStart32.HC#L57			
+Kernel	progress4_max	0x17b0				
+Kernel	progress4_t0	0x17b8				
+Kernel	SYS_PROGRESS4_T0	0x17b8	Kernel/KStart32.HC#L58			
+Kernel	progress4_tf	0x17c0				
+Kernel	SYS_PROGRESS4_TF	0x17c0	Kernel/KStart32.HC#L59			
+Kernel	SYS_PROGRESS4_DESC	0x17c8	Kernel/KStart32.HC#L60			
+Kernel	progress4_desc	0x17c8				
+Kernel	sys_focus_task	0x17f8				
+Kernel	SYS_FOCUS_TASK	0x17f8	Kernel/KStart32.HC#L63			
+Kernel	cpu_structs	0x1800				
+Kernel	SYS_CPU_STRUCTS	0x1800	Kernel/KStart32.HC#L64			
+Kernel	mp_cnt	0x1808				
+Kernel	SYS_MP_CNT	0x1808	Kernel/KStart32.HC#L65			
+Kernel	mp_cnt_initial	0x1810				
+Kernel	SYS_MP_CNT_INITIAL	0x1810	Kernel/KStart32.HC#L66			
+Kernel	SYS_MP_CNT_LOCK	0x1818	Kernel/KStart32.HC#L67			
+Kernel	mp_cnt_lock	0x1818				
+Kernel	SYS_CACHE_LINE_WIDTH	0x1820	Kernel/KStart32.HC#L70			
+Kernel	sys_cache_line_width	0x1820				
+Kernel	sys_semas	0x1880				
+Kernel	SYS_SEMAS	0x1880	Kernel/KStart32.HC#L72			
+Kernel	CORE0_32BIT_INIT	0x2300	Kernel/KStart32.HC#L75			
+Kernel	SYS_ENTER_LONG_MODE	0x23fe	Kernel/KStart64.HC#L44			
+Kernel	SYS_RAM_REBOOT	0x243f	Kernel/KStart64.HC#L74			
+Kernel	_D3_NORM	0x2480	Kernel/KMathA.HC#L3			
+Kernel	SYS_RAM_REBOOT_END	0x2480	Kernel/KStart64.HC#L98			
+Kernel	_D3_NORM_SQR	0x24a7	Kernel/KMathA.HC#L21			
+Kernel	_D3_DIST	0x24cc	Kernel/KMathA.HC#L38			
+Kernel	_D3_DIST_SQR	0x24ff	Kernel/KMathA.HC#L60			
+Kernel	_D3_CROSS	0x2530	Kernel/KMathA.HC#L81			
+Kernel	_D3_DOT	0x2572	Kernel/KMathA.HC#L112			
+Kernel	_D3_ADD	0x259d	Kernel/KMathA.HC#L130			
+Kernel	_D3_SUB	0x25c9	Kernel/KMathA.HC#L148			
+Kernel	_D3_MUL	0x25f5	Kernel/KMathA.HC#L166			
+Kernel	_D3_DIV	0x261c	Kernel/KMathA.HC#L183			
+Kernel	_D3_ZERO	0x2643	Kernel/KMathA.HC#L200			
+Kernel	_D3_COPY	0x265c	Kernel/KMathA.HC#L211			
+Kernel	_D3_EQU	0x2682	Kernel/KMathA.HC#L225			
+Kernel	_D3_ADD_EQU	0x26a5	Kernel/KMathA.HC#L238			
+Kernel	_D3_SUB_EQU	0x26cd	Kernel/KMathA.HC#L255			
+Kernel	_D3_MUL_EQU	0x26f5	Kernel/KMathA.HC#L272			
+Kernel	_D3_DIV_EQU	0x2718	Kernel/KMathA.HC#L288			
+Kernel	_D3_UNIT	0x273b	Kernel/KMathA.HC#L304			
+Kernel	_SQR	0x2783	Kernel/KMathA.HC#L336			
+Kernel	_SIGN	0x2797	Kernel/KMathA.HC#L346			
+Kernel	_ARG	0x27d1	Kernel/KMathA.HC#L365			
+Kernel	_ROUND	0x27f0	Kernel/KMathA.HC#L379			
+Kernel	_TRUNC	0x2821	Kernel/KMathA.HC#L399			
+Kernel	_FLOOR	0x2852	Kernel/KMathA.HC#L419			
+Kernel	_CEIL	0x2887	Kernel/KMathA.HC#L440			
+Kernel	SYS_POW	0x28bc	Kernel/KMathA.HC#L461			
+Kernel	_POW	0x294f	Kernel/KMathA.HC#L514			
+Kernel	_POW10	0x2964	Kernel/KMathA.HC#L523			
+Kernel	_EXP	0x29b6	Kernel/KMathA.HC#L557			
+Kernel	_LOG10	0x2a08	Kernel/KMathA.HC#L591			
+Kernel	_LOG2	0x2a1e	Kernel/KMathA.HC#L602			
+Kernel	_LN	0x2a34	Kernel/KMathA.HC#L613			
+Kernel	_FLDCW	0x2a4a	Kernel/KMathA.HC#L624			
+Kernel	_FSTCW	0x2a55	Kernel/KMathA.HC#L631			
+Kernel	_FSTSW	0x2a67	Kernel/KMathA.HC#L640			
+Kernel	_FCLEX	0x2a6c	Kernel/KMathA.HC#L645			
+Kernel	_MEMSET	0x2a70	Kernel/KUtils.HC#L2			
+Kernel	_MEMSET_U16	0x2a8d	Kernel/KUtils.HC#L15			
+Kernel	_MEMSET_U32	0x2aaa	Kernel/KUtils.HC#L28			
+Kernel	_MEMSET_I64	0x2ac6	Kernel/KUtils.HC#L41			
+Kernel	_MEMCPY	0x2ae3	Kernel/KUtils.HC#L54			
+Kernel	_MEMCMP	0x2b02	Kernel/KUtils.HC#L69			
+Kernel	_BEQU	0x2b2d	Kernel/KUtils.HC#L88			
+Kernel	_LBEQU	0x2b54	Kernel/KUtils.HC#L103			
+Kernel	_CLAMP_I64	0x2b7d	Kernel/KUtils.HC#L120			
+Kernel	_CLAMP_U64	0x2b9f	Kernel/KUtils.HC#L132			
+Kernel	_CALL	0x2bc1	Kernel/KUtils.HC#L144			
+Kernel	_BIT_FIELD_OR_U32	0x2bd4	Kernel/KUtils.HC#L153			
+Kernel	_BIT_FIELD_EXT_U32	0x2bf9	Kernel/KUtils.HC#L166			
+Kernel	_XCHG_I64	0x2c2b	Kernel/KUtils.HC#L183			
+Kernel	_XCHG_U32	0x2c3e	Kernel/KUtils.HC#L191			
+Kernel	_XCHG_U16	0x2c4f	Kernel/KUtils.HC#L199			
+Kernel	_XCHG_U8	0x2c63	Kernel/KUtils.HC#L207			
+Kernel	_LXCHG_I64	0x2c76	Kernel/KUtils.HC#L216			
+Kernel	_LXCHG_U32	0x2c8a	Kernel/KUtils.HC#L225			
+Kernel	_LXCHG_U16	0x2c9c	Kernel/KUtils.HC#L234			
+Kernel	_LXCHG_U8	0x2cb1	Kernel/KUtils.HC#L243			
+Kernel	_REP_IN_U32	0x2cc5	Kernel/KUtils.HC#L252			
+Kernel	_REP_IN_U16	0x2cdd	Kernel/KUtils.HC#L263			
+Kernel	_REP_IN_U8	0x2cf6	Kernel/KUtils.HC#L274			
+Kernel	_REP_OUT_U32	0x2d0f	Kernel/KUtils.HC#L285			
+Kernel	_REP_OUT_U16	0x2d27	Kernel/KUtils.HC#L296			
+Kernel	_REP_OUT_U8	0x2d40	Kernel/KUtils.HC#L307			
+Kernel	_CPUID	0x2d57	Kernel/KUtils.HC#L318			
+Kernel	_CALL_IND	0x2d7b	Kernel/KUtils.HC#L332			
+Kernel	_CALLEXTNUM	0x2db6	Kernel/KUtils.HC#L361			
+Kernel	_CALLEXTSTR	0x2dfa	Kernel/KUtils.HC#L391			
+Kernel	SET_GS_BASE	0x2e64	Kernel/KUtils.HC#L432			
+Kernel	SET_FS_BASE	0x2e7a	Kernel/KUtils.HC#L444			
+Kernel	_RET	0x2e8f	Kernel/KUtils.HC#L455			
+Kernel	_SET_MSR	0x2e90	Kernel/KUtils.HC#L457			
+Kernel	_SYS_HLT	0x2eaa	Kernel/KUtils.HC#L467			
+Kernel	StrPrintHex	0x2eae	Kernel/StrA.HC#L1			
+Kernel	PutHex	0x2f1e	Kernel/StrA.HC#L12			
+Kernel	PUT_HEX_U64	0x2f6e	Kernel/StrA.HC#L22			
+Kernel	PUT_HEX_U32	0x2f87	Kernel/StrA.HC#L29			
+Kernel	PUT_HEX_U16	0x2fa0	Kernel/StrA.HC#L36			
+Kernel	PUT_HEX_U8	0x2fb9	Kernel/StrA.HC#L43			
+Kernel	PUT_CHARS	0x2fd2	Kernel/StrA.HC#L50			
+Kernel	PUT_STR	0x2fe9	Kernel/StrA.HC#L57			
+Kernel	_STRCPY	0x3000	Kernel/StrA.HC#L64			
+Kernel	_STRCMP	0x3028	Kernel/StrA.HC#L85			
+Kernel	TO_UPPER	0x305b	Kernel/StrA.HC#L109			
+Kernel	_STRICMP	0x3066	Kernel/StrA.HC#L116			
+Kernel	_STRNCMP	0x30b9	Kernel/StrA.HC#L153			
+Kernel	_STRNICMP	0x30fb	Kernel/StrA.HC#L182			
+Kernel	_STRMATCH	0x3157	Kernel/StrA.HC#L222			
+Kernel	_STRIMATCH	0x31ac	Kernel/StrA.HC#L261			
+Kernel	char_bmp_alpha	0x321c				
+Kernel	char_bmp_alpha_numeric	0x325c				
+Kernel	char_bmp_alpha_numeric_no_at	0x329c				
+Kernel	char_bmp_word	0x32dc				
+Kernel	char_bmp_filename	0x331c				
+Kernel	char_bmp_dec_numeric	0x335c				
+Kernel	char_bmp_hex_numeric	0x339c				
+Kernel	char_bmp_white_space	0x33dc				
+Kernel	char_bmp_non_eol_white_space	0x341c				
+Kernel	char_bmp_zero_cr_nl_cursor	0x345c				
+Kernel	char_bmp_zero_tab_cr_nl_cursor	0x349c				
+Kernel	char_bmp_zero_tab_cr_nl_cursor_dollar	0x34dc				
+Kernel	char_bmp_macro	0x351c				
+Kernel	char_bmp_printable	0x355c				
+Kernel	char_bmp_displayable	0x359c				
+Kernel	char_bmp_safe_dollar	0x35dc				
+Kernel	char_bmp_non_eol	0x361c				
+Kernel	LstSub	0x365c	Kernel/StrA.HC#L397			
+Kernel	LstMatch	0x36bc	Kernel/StrA.HC#L416			
+Kernel	StrOcc	0x37e4	Kernel/StrA.HC#L462			
+Kernel	Spaces2Tabs	0x382c	Kernel/StrA.HC#L472			
+Kernel	StrUtil	0x3934	Kernel/StrA.HC#L519			
+Kernel	StrFirstOcc	0x3abc	Kernel/StrA.HC#L567			
+Kernel	StrFirstRem	0x3b04	Kernel/StrA.HC#L577			
+Kernel	StrLastOcc	0x3b9c	Kernel/StrA.HC#L594			
+Kernel	StrLastRem	0x3be4	Kernel/StrA.HC#L604			
+Kernel	StrFind	0x3c44	Kernel/StrA.HC#L619			
+Kernel	WildMatch	0x3d24	Kernel/StrA.HC#L651			
+Kernel	sys_macro_head	0x3df0				
+Kernel	sys_macro_task	0x3e60				
+Kernel	sys_clip_doc	0x3e68				
+Kernel	adam_task	0x3e70				
+Kernel	sys_num_spawned_tasks	0x3e78				
+Kernel	sys_winmgr_task	0x3e80				
+Kernel	sys_task_being_scrn_updated	0x3e88				
+Kernel	rev_bits_table	0x3e90				
+Kernel	set_bits_table	0x3e98				
+Kernel	local_time_offset	0x3ea0				
+Kernel	pow10_I64	0x3ea8				
+Kernel	sys_os_version	0x3eb0				
+Kernel	acd	0x3eb8				
+Kernel	ac	0x3f30				
+Kernel	blkdev	0x4018				
+Kernel	cnts	0x4198				
+Kernel	dbg	0x41e0				
+Kernel	dev	0x4228				
+Kernel	ms_grid	0x4318				
+Kernel	ms	0x4368				
+Kernel	ms_last	0x4410				
+Kernel	kbd	0x44b8				
+Kernel	keydev	0x4540				
+Kernel	ms_hard	0x4630				
+Kernel	ms_hard_last	0x46b8				
+Kernel	scrncast	0x4740				
+Kernel	text	0x4788				
+Kernel	fp_getstr2	0x47e0				
+Kernel	fp_update_ctrls	0x47e8				
+Kernel	fp_doc_put	0x47f0				
+Kernel	fp_set_std_palette	0x47f8				
+Kernel	Clamp	0x4800	Kernel/KMathB.HC#L1			
+Kernel	Min	0x4838	Kernel/KMathB.HC#L10			
+Kernel	Max	0x4858	Kernel/KMathB.HC#L18			
+Kernel	Pow10I64	0x4878	Kernel/KMathB.HC#L26			
+Kernel	FloorU64	0x48c0	Kernel/KMathB.HC#L36			
+Kernel	CeilU64	0x48e8	Kernel/KMathB.HC#L41			
+Kernel	RoundI64	0x4918	Kernel/KMathB.HC#L47			
+Kernel	FloorI64	0x4940	Kernel/KMathB.HC#L52			
+Kernel	CeilI64	0x4990	Kernel/KMathB.HC#L62			
+Kernel	RandI16	0x49e8	Kernel/KMathB.HC#L77			
+Kernel	RandU16	0x4a78	Kernel/KMathB.HC#L87			
+Kernel	RandI32	0x4b08	Kernel/KMathB.HC#L97			
+Kernel	RandU32	0x4b98	Kernel/KMathB.HC#L107			
+Kernel	RandI64	0x4c28	Kernel/KMathB.HC#L117			
+Kernel	RandU64	0x4ca8	Kernel/KMathB.HC#L127			
+Kernel	Rand	0x4d28	Kernel/KMathB.HC#L137			
+Kernel	Seed	0x4dc8	Kernel/KMathB.HC#L147			
+Kernel	TaskFocusNext	0x4e28	Kernel/Sched.HC#L38			
+Kernel	TASK_CONTEXT_SAVE	0x4e88	Kernel/Sched.HC#L55			
+Kernel	_TASK_CONTEXT_RESTORE	0x4eed	Kernel/Sched.HC#L99			
+Kernel	_TASK_END_NOW	0x4f8d	Kernel/Sched.HC#L150			
+Kernel	_YIELD	0x4f9c	Kernel/Sched.HC#L156			
+Kernel	SYS_IDLE_PT	0x503a	Kernel/Sched.HC#L203			
+Kernel	TaskQueIns	0x512d	Kernel/Sched.HC#L287	src/sched.zig#L37	0x43809	yes
+Kernel	TaskQueRem	0x5185	Kernel/Sched.HC#L301	src/sched.zig#L44	0x43845	yes
+Kernel	TaskQueInsChild	0x51bd	Kernel/Sched.HC#L314	src/sched.zig#L49	0x43873	yes
+Kernel	SYS_INIT_PAGE_TABLES	0x520d	Kernel/Mem/PageTables.HC#L5			
+Kernel	SYS_INIT_16MEG_SYS_CODE_BP	0x53c5	Kernel/Mem/PageTables.HC#L156			
+Kernel	MemPageTable	0x5453	Kernel/Mem/PageTables.HC#L199	src/memory.zig#L117	0x43573	yes
+Kernel	SysBadFree	0x5493	Kernel/Mem/MemPag.HC#L1			
+Kernel	SysBadMAlloc	0x54bb	Kernel/Mem/MemPag.HC#L6			
+Kernel	MemPagAlloc	0x54e3	Kernel/Mem/MemPag.HC#L11	src/memory.zig#L85	0x435be	yes
+Kernel	MemPagFree	0x563b	Kernel/Mem/MemPag.HC#L83	src/memory.zig#L91	0x436ba	yes
+Kernel	MemPagTaskAlloc	0x56db	Kernel/Mem/MemPag.HC#L114			
+Kernel	MemPagTaskFree	0x57ab	Kernel/Mem/MemPag.HC#L153			
+Kernel	BlkPoolAdd	0x57fb	Kernel/Mem/BlkPool.HC#L1	src/memory.zig#L98	0x4374a	yes
+Kernel	BlkPoolInit	0x5873	Kernel/Mem/BlkPool.HC#L18	src/memory.zig#L108	0x437c0	unseen
+Kernel	BlkPoolsInit	0x58e3	Kernel/Mem/BlkPool.HC#L29			
+Kernel	_MALLOC	0x5a3b	Kernel/Mem/MAllocFree.HC#L4			
+Kernel	_FREE	0x5c05	Kernel/Mem/MAllocFree.HC#L223			
+Kernel	_MSIZE	0x5cbc	Kernel/Mem/MAllocFree.HC#L336			
+Kernel	_MSIZE2	0x5ce3	Kernel/Mem/MAllocFree.HC#L352			
+Kernel	_MHEAP_CTRL	0x5d06	Kernel/Mem/MAllocFree.HC#L367			
+Kernel	AMAlloc	0x5d29	Kernel/Mem/MAllocFree.HC#L390			
+Kernel	CAlloc	0x5d49	Kernel/Mem/MAllocFree.HC#L395			
+Kernel	ACAlloc	0x5d81	Kernel/Mem/MAllocFree.HC#L402			
+Kernel	MAllocIdent	0x5da1	Kernel/Mem/MAllocFree.HC#L407			
+Kernel	AMAllocIdent	0x5df1	Kernel/Mem/MAllocFree.HC#L418			
+Kernel	MAllocAligned	0x5e11	Kernel/Mem/MAllocFree.HC#L423			
+Kernel	CAllocAligned	0x5e89	Kernel/Mem/MAllocFree.HC#L434			
+Kernel	StrNew	0x5f09	Kernel/Mem/MAllocFree.HC#L446			
+Kernel	AStrNew	0x5f71	Kernel/Mem/MAllocFree.HC#L461			
+Kernel	HeapCtrlInit	0x5f91	Kernel/Mem/HeapCtrl.HC#L1			
+Kernel	HeapCtrlDel	0x5ff9	Kernel/Mem/HeapCtrl.HC#L15			
+Kernel	Mem32DevIns	0x6051	Kernel/Mem/MemPhysical.HC#L1			
+Kernel	Mem32DevInit	0x6169	Kernel/Mem/MemPhysical.HC#L30			
+Kernel	Mem32DevAlloc	0x6229	Kernel/Mem/MemPhysical.HC#L58			
+Kernel	Mem32DevFree	0x6319	Kernel/Mem/MemPhysical.HC#L91			
+Kernel	Mem64DevAlloc	0x6379	Kernel/Mem/MemPhysical.HC#L108			
+Kernel	Mem64DevFree	0x6421	Kernel/Mem/MemPhysical.HC#L127			
+Kernel	UncachedAliasAlloc	0x6471	Kernel/Mem/MemPhysical.HC#L138			
+Kernel	BIOSTotalMem	0x64e9	Kernel/Mem/MemPhysical.HC#L151			
+Kernel	Scale2Mem	0x6569	Kernel/Mem/MemPhysical.HC#L169			
+Kernel	sys_font_std	0x65e8				
+Kernel	sys_font_cyrillic	0x6de8				
+Kernel	Tabs2Spaces	0x75e8	Kernel/StrB.HC#L1			
+Kernel	ScaleIndent	0x7708	Kernel/StrB.HC#L35			
+Kernel	MStrUtil	0x7800	Kernel/StrB.HC#L58			
+Kernel	GetOutOfDollar	0x7880	Kernel/StrB.HC#L75			
+Kernel	YorN	0x78e8	Kernel/StrB.HC#L87			
+Kernel	PressAKey	0x7980	Kernel/StrB.HC#L103			
+Kernel	AreYouSure	0x79c0	Kernel/StrB.HC#L109			
+Kernel	Help	0x79f0	Kernel/StrB.HC#L115			
+Kernel	ScanFlags	0x7a40	Kernel/StrB.HC#L123			
+Kernel	StrPrintFlags	0x7bc8	Kernel/StrB.HC#L177			
+Kernel	SYS_HASH_STR	0x7c28	Kernel/KHashA.HC#L3			
+Kernel	SYS_HASH_SINGLE_TABLE_FIND1	0x7c4d	Kernel/KHashA.HC#L29			
+Kernel	SYS_HASH_SINGLE_TABLE_FIND	0x7c52	Kernel/KHashA.HC#L40			
+Kernel	SYS_HASH_FIND1	0x7c9b	Kernel/KHashA.HC#L80			
+Kernel	SYS_HASH_FIND	0x7ca0	Kernel/KHashA.HC#L88			
+Kernel	SYS_HASH_BUCKET_FIND	0x7cc4	Kernel/KHashA.HC#L108			
+Kernel	_HASH_STR	0x7cd8	Kernel/KHashA.HC#L119			
+Kernel	_HASH_FIND	0x7ceb	Kernel/KHashA.HC#L128			
+Kernel	_HASH_SINGLE_TABLE_FIND	0x7d0c	Kernel/KHashA.HC#L142			
+Kernel	_HASH_BUCKET_FIND	0x7d32	Kernel/KHashA.HC#L157			
+Kernel	_HASH_ADD	0x7d4b	Kernel/KHashA.HC#L169			
+Kernel	_HASH_ADD_AFTER	0x7d78	Kernel/KHashA.HC#L190			
+Kernel	_HASH_REM_DEL	0x7d9a	Kernel/KHashA.HC#L207			
+Kernel	INT_MP_CRASH_ADDR	0x7e05	Kernel/KInts.HC#L2			
+Kernel	INT_WAKE	0x7e09	Kernel/KInts.HC#L5			
+Kernel	IRQ_TIMER	0x7e24	Kernel/KInts.HC#L16			
+Kernel	INT_FAULT	0x7eaf	Kernel/KInts.HC#L61			
+Kernel	INT_FAULT_ERR_CODE_BITMAP	0x7f32	Kernel/KInts.HC#L93			
+Kernel	IntEntryGet	0x7f52	Kernel/KInts.HC#L97	src/devices.zig#L24	0x43247	yes
+Kernel	IntEntrySet	0x7f9a	Kernel/KInts.HC#L109	src/devices.zig#L27	0x43273	yes
+Kernel	IntsInit	0x8042	Kernel/KInts.HC#L129	src/devices.zig#L34	0x43320	yes
+Kernel	IntNop	0x808a	Kernel/KInts.HC#L143			
+Kernel	IntDivZero	0x80ca	Kernel/KInts.HC#L150			
+Kernel	IntFaultHndlrsNew	0x818a	Kernel/KInts.HC#L166			
+Kernel	IntInit1	0x81f2	Kernel/KInts.HC#L180			
+Kernel	IntInit2	0x8262	Kernel/KInts.HC#L195			
+Kernel	LinkedLstDel	0x8322	Kernel/KDataTypes.HC#L1			
+Kernel	LinkedLstCopy	0x834a	Kernel/KDataTypes.HC#L11			
+Kernel	LinkedLstCnt	0x8392	Kernel/KDataTypes.HC#L21			
+Kernel	LinkedLstSize	0x83ba	Kernel/KDataTypes.HC#L31			
+Kernel	QueDel	0x83ea	Kernel/KDataTypes.HC#L41			
+Kernel	QueCopy	0x843a	Kernel/KDataTypes.HC#L53			
+Kernel	QueCnt	0x84a2	Kernel/KDataTypes.HC#L65			
+Kernel	QueSize	0x84d2	Kernel/KDataTypes.HC#L76			
+Kernel	QueVectU8New	0x850a	Kernel/KDataTypes.HC#L87			
+Kernel	QueVectU8Put	0x8552	Kernel/KDataTypes.HC#L96			
+Kernel	QueVectU8Del	0x864a	Kernel/KDataTypes.HC#L132			
+Kernel	QueVectU8Get	0x8672	Kernel/KDataTypes.HC#L140			
+Kernel	FifoU8New	0x86da	Kernel/KDataTypes.HC#L155			
+Kernel	FifoU8Del	0x873a	Kernel/KDataTypes.HC#L167			
+Kernel	FifoU8Ins	0x875a	Kernel/KDataTypes.HC#L173			
+Kernel	FifoU8Rem	0x87aa	Kernel/KDataTypes.HC#L190			
+Kernel	FifoU8Peek	0x87fa	Kernel/KDataTypes.HC#L205			
+Kernel	FifoU8Flush	0x8832	Kernel/KDataTypes.HC#L219			
+Kernel	FifoU8Cnt	0x8852	Kernel/KDataTypes.HC#L227			
+Kernel	FifoI64New	0x88a2	Kernel/KDataTypes.HC#L240			
+Kernel	FifoI64Del	0x890a	Kernel/KDataTypes.HC#L252			
+Kernel	FifoI64Ins	0x892a	Kernel/KDataTypes.HC#L258			
+Kernel	FifoI64Rem	0x8982	Kernel/KDataTypes.HC#L275			
+Kernel	FifoI64Peek	0x89d2	Kernel/KDataTypes.HC#L290			
+Kernel	FifoI64Flush	0x8a12	Kernel/KDataTypes.HC#L304			
+Kernel	FifoI64Cnt	0x8a32	Kernel/KDataTypes.HC#L312			
+Kernel	_ARC_ENTRY_GET	0x8a82	Kernel/Compress.HC#L42	src/archive.zig#L93	0x4212e	yes
+Kernel	ArcDetermineCompressionType	0x8b43	Kernel/Compress.HC#L102	src/archive.zig#L124	0x421f0	yes
+Kernel	ArcCompressBuf	0x8b7b	Kernel/Compress.HC#L110	src/archive.zig#L165	0x423e4	yes
+Kernel	ArcFinishCompression	0x8c9b	Kernel/Compress.HC#L155	src/archive.zig#L194	0x42534	yes
+Kernel	ArcExpandBuf	0x8cdb	Kernel/Compress.HC#L165	src/archive.zig#L129	0x42210	yes
+Kernel	ArcCtrlNew	0x8ed3	Kernel/Compress.HC#L221			
+Kernel	ArcCtrlDel	0x8f93	Kernel/Compress.HC#L244			
+Kernel	ExpandBuf	0x8fb3	Kernel/Compress.HC#L250			
+Kernel	CompressBuf	0x909b	Kernel/Compress.HC#L281			
+Kernel	HashTypeNum	0x91ab	Kernel/KHashB.HC#L1			
+Kernel	HashVal	0x91db	Kernel/KHashB.HC#L9			
+Kernel	HashTableNew	0x926b	Kernel/KHashB.HC#L50			
+Kernel	HashDel	0x92b3	Kernel/KHashB.HC#L59			
+Kernel	HashTableDel	0x93a3	Kernel/KHashB.HC#L90			
+Kernel	HashTablePurge	0x940b	Kernel/KHashB.HC#L107			
+Kernel	HashGenericAdd	0x94db	Kernel/KHashB.HC#L140			
+Kernel	HashSrcFileSet	0x9563	Kernel/KHashB.HC#L154			
+Kernel	HashPublic	0x961b	Kernel/KHashB.HC#L170			
+Kernel	HashLstAdd	0x969b	Kernel/KHashB.HC#L185			
+Kernel	HashDefineLstAdd	0x9723	Kernel/KHashB.HC#L206			
+Kernel	FramePtr	0x977b	Kernel/KHashB.HC#L215			
+Kernel	FramePtrAdd	0x97cb	Kernel/KHashB.HC#L225			
+Kernel	FramePtrSet	0x97fb	Kernel/KHashB.HC#L230			
+Kernel	FramePtrDel	0x985b	Kernel/KHashB.HC#L240			
+Kernel	LoadOneImport	0x98c3	Kernel/KLoad.HC#L1			
+Kernel	SysSymImportsResolve	0x9abb	Kernel/KLoad.HC#L55			
+Kernel	LoadPass1	0x9b1b	Kernel/KLoad.HC#L67			
+Kernel	LoadPass2	0x9deb	Kernel/KLoad.HC#L154	src/loader.zig#L15	0x41c8b	yes
+Kernel	Load	0x9e9b	Kernel/KLoad.HC#L181			
+Kernel	LoadKernel	0xa083	Kernel/KLoad.HC#L240			
+Kernel	mon_start_days1	0xa0d4				
+Kernel	mon_start_days2	0xa0ec				
+Kernel	YearStartDate	0xa104	Kernel/KDate.HC#L8			
+Kernel	Struct2Date	0xa184	Kernel/KDate.HC#L14			
+Kernel	DayOfWeek	0xa274	Kernel/KDate.HC#L30			
+Kernel	Date2Struct	0xa2bc	Kernel/KDate.HC#L39			
+Kernel	FirstDayOfMon	0xa494	Kernel/KDate.HC#L71			
+Kernel	LastDayOfMon	0xa4dc	Kernel/KDate.HC#L82			
+Kernel	FirstDayOfYear	0xa534	Kernel/KDate.HC#L98			
+Kernel	LastDayOfYear	0xa57c	Kernel/KDate.HC#L110			
+Kernel	Bcd2Bin	0xa5cc	Kernel/KDate.HC#L123			
+Kernel	NowDateTimeStruct	0xa614	Kernel/KDate.HC#L133			
+Kernel	Now	0xa77c	Kernel/KDate.HC#L191			
+Kernel	SPutChar	0xa7a4	Kernel/StrPrint.HC#L1			
+Kernel	OutStr	0xa82c	Kernel/StrPrint.HC#L20			
+Kernel	MPrintTime	0xa91c	Kernel/StrPrint.HC#L42			
+Kernel	MPrintDate	0xa97c	Kernel/StrPrint.HC#L49			
+Kernel	MPrintQ	0xa9e4	Kernel/StrPrint.HC#L56			
+Kernel	MPrintq	0xabd4	Kernel/StrPrint.HC#L113			
+Kernel	sys_pos_pows_lets	0xaea8				
+Kernel	sys_neg_pows_lets	0xaec0				
+Kernel	sys_pos_pows_lst	0xaed8				
+Kernel	sys_neg_pows_lst	0xaf10				
+Kernel	StrPrintJoin	0xaf46	Kernel/StrPrint.HC#L208			
+Kernel	StrPrint	0xcb3e	Kernel/StrPrint.HC#L876			
+Kernel	CatPrint	0xcb66	Kernel/StrPrint.HC#L881			
+Kernel	Print	0xcbae	Kernel/StrPrint.HC#L890			
+Kernel	MStrPrint	0xcbe6	Kernel/StrPrint.HC#L898			
+Kernel	PrintErr	0xcc2e	Kernel/StrPrint.HC#L906			
+Kernel	PrintWarn	0xccce	Kernel/StrPrint.HC#L914			
+Kernel	Str2I64	0xcd6e	Kernel/StrScan.HC#L1			
+Kernel	Str2F64	0xcf56	Kernel/StrScan.HC#L55			
+Kernel	Str2Date	0xd18e	Kernel/StrScan.HC#L138			
+Kernel	StrScan	0xd446	Kernel/StrScan.HC#L212			
+Kernel	DefineLoad	0xd91e	Kernel/KDefine.HC#L1			
+Kernel	DefineLstLoad	0xd9a6	Kernel/KDefine.HC#L13			
+Kernel	UndefinedDefine	0xdabe	Kernel/KDefine.HC#L43			
+Kernel	Define	0xdb26	Kernel/KDefine.HC#L49			
+Kernel	DefineSub	0xdb6e	Kernel/KDefine.HC#L60			
+Kernel	DefineCnt	0xdbde	Kernel/KDefine.HC#L74			
+Kernel	DefineMatch	0xdc2e	Kernel/KDefine.HC#L85			
+Kernel	DefinePrint	0xdc5e	Kernel/KDefine.HC#L90			
+Kernel	SysDefinesLoad	0xdca6	Kernel/KDefine.HC#L97			
+Kernel	Color2Str	0xe19e	Kernel/KDefine.HC#L127			
+Kernel	str2color_lst	0xe340				
+Kernel	Str2ColorU16	0xe34e	Kernel/KDefine.HC#L158			
+Kernel	Str2ColorU32	0xe526	Kernel/KDefine.HC#L202			
+Kernel	RawPutChar	0xe5b6	Kernel/Display.HC#L1	src/display.zig#L70	0x42f67	yes
+Kernel	VGAFlush	0xe8fe	Kernel/Display.HC#L88			
+Kernel	WinDerivedValsUpdate	0xe90e	Kernel/Display.HC#L93			
+Kernel	WinInside	0xe9e6	Kernel/Display.HC#L110			
+Kernel	PortNop	0xea86	Kernel/KMisc.HC#L1			
+Kernel	EndianU16	0xea96	Kernel/KMisc.HC#L7			
+Kernel	EndianU32	0xeabe	Kernel/KMisc.HC#L15			
+Kernel	EndianI64	0xeaf6	Kernel/KMisc.HC#L25			
+Kernel	BCnt	0xeb46	Kernel/KMisc.HC#L39			
+Kernel	IntCore0TimerHndlr	0xeb86	Kernel/KMisc.HC#L47			
+Kernel	SysTimerRead	0xebee	Kernel/KMisc.HC#L61			
+Kernel	HPET	0xec76	Kernel/KMisc.HC#L80			
+Kernel	TimeCal	0xeca6	Kernel/KMisc.HC#L85			
+Kernel	tS	0xedee	Kernel/KMisc.HC#L122			
+Kernel	Blink	0xee4e	Kernel/KMisc.HC#L130			
+Kernel	Busy	0xeea6	Kernel/KMisc.HC#L136			
+Kernel	SleepUntil	0xef16	Kernel/KMisc.HC#L147			
+Kernel	Sleep	0xef6e	Kernel/KMisc.HC#L155			
+Kernel	Ona2Freq	0xefae	Kernel/KMisc.HC#L163			
+Kernel	Freq2Ona	0xf006	Kernel/KMisc.HC#L171			
+Kernel	Snd	0xf05e	Kernel/KMisc.HC#L179	src/devices.zig#L93	0x43468	yes
+Kernel	ScrnCast	0xf16e	Kernel/KMisc.HC#L206			
+Kernel	SndRst	0xf22e	Kernel/KMisc.HC#L225			
+Kernel	Beep	0xf266	Kernel/KMisc.HC#L237			
+Kernel	Mute	0xf2c6	Kernel/KMisc.HC#L251			
+Kernel	IsMute	0xf316	Kernel/KMisc.HC#L265			
+Kernel	Silent	0xf32e	Kernel/KMisc.HC#L270			
+Kernel	IsSilent	0xf356	Kernel/KMisc.HC#L275			
+Kernel	SysDbg	0xf376	Kernel/KMisc.HC#L280			
+Kernel	IsSysDbg	0xf39e	Kernel/KMisc.HC#L285			
+Kernel	Raw	0xf3b6	Kernel/KMisc.HC#L290			
+Kernel	IsRaw	0xf3fe	Kernel/KMisc.HC#L297			
+Kernel	SingleUser	0xf426	Kernel/KMisc.HC#L302			
+Kernel	IsSingleUser	0xf44e	Kernel/KMisc.HC#L307			
+Kernel	DbgMode	0xf466	Kernel/KMisc.HC#L312			
+Kernel	IsDbgMode	0xf48e	Kernel/KMisc.HC#L317			
+Kernel	ProgressBarsRst	0xf4a6	Kernel/KMisc.HC#L322			
+Kernel	ChkPtr	0xf4ee	Kernel/KDbg.HC#L1			
+Kernel	ChkCodePtr	0xf54e	Kernel/KDbg.HC#L16			
+Kernel	ChkOnStk	0xf5ae	Kernel/KDbg.HC#L31			
+Kernel	UnusedStk	0xf62e	Kernel/KDbg.HC#L46			
+Kernel	Caller	0xf696	Kernel/KDbg.HC#L60			
+Kernel	TaskCaller	0xf6ee	Kernel/KDbg.HC#L75			
+Kernel	StkRep	0xf7b6	Kernel/KDbg.HC#L104			
+Kernel	CallerRep	0xf9a6	Kernel/KDbg.HC#L152			
+Kernel	D	0xfa4e	Kernel/KDbg.HC#L172			
+Kernel	Dm	0xfb6e	Kernel/KDbg.HC#L204			
+Kernel	Da	0xfb8e	Kernel/KDbg.HC#L209			
+Kernel	RawPrint	0xfbde	Kernel/KDbg.HC#L217			
+Kernel	RawD	0xfc86	Kernel/KDbg.HC#L234			
+Kernel	RawDm	0xfd06	Kernel/KDbg.HC#L250			
+Kernel	TaskRegAddr	0xfd86	Kernel/KDbg.HC#L266			
+Kernel	RawDr	0xfe66	Kernel/KDbg.HC#L291			
+Kernel	Dr	0x1006e	Kernel/KDbg.HC#L328			
+Kernel	SysGetStr2	0x100f6	Kernel/KDbg.HC#L337			
+Kernel	BptFind	0x1012e	Kernel/KDbg.HC#L344			
+Kernel	BptS	0x101b6	Kernel/KDbg.HC#L368			
+Kernel	BptR	0x1024e	Kernel/KDbg.HC#L389			
+Kernel	B	0x102d6	Kernel/KDbg.HC#L407			
+Kernel	B2	0x10336	Kernel/KDbg.HC#L422			
+Kernel	G	0x103b6	Kernel/KDbg.HC#L444			
+Kernel	G2	0x10566	Kernel/KDbg.HC#L469			
+Kernel	S	0x105c6	Kernel/KDbg.HC#L479			
+Kernel	DbgHelp	0x10656	Kernel/KDbg.HC#L498			
+Kernel	Dbg2	0x10aee	Kernel/KDbg.HC#L533			
+Kernel	Fault3	0x10c2e	Kernel/KDbg.HC#L564			
+Kernel	Fault2	0x10dae	Kernel/KDbg.HC#L596			
+Kernel	Panic	0x10fd6	Kernel/KDbg.HC#L638			
+Kernel	Dbg	0x1100e	Kernel/KDbg.HC#L649			
+Kernel	PutKey	0x1102e	Kernel/KeyDev.HC#L1			
+Kernel	PutChars	0x110ce	Kernel/KeyDev.HC#L20			
+Kernel	PutS	0x110f6	Kernel/KeyDev.HC#L29			
+Kernel	KeyDescSet	0x111ce	Kernel/KeyDev.HC#L56			
+Kernel	KeyDevRem	0x11226	Kernel/KeyDev.HC#L64			
+Kernel	KeyDevAdd	0x1124e	Kernel/KeyDev.HC#L70			
+Kernel	KDRawPutKey	0x112d6	Kernel/KeyDev.HC#L88			
+Kernel	KDRawPutS	0x112fe	Kernel/KeyDev.HC#L97			
+Kernel	KDInputFilterPutKey	0x1133e	Kernel/KeyDev.HC#L108			
+Kernel	KDInputFilterPutS	0x11376	Kernel/KeyDev.HC#L117			
+Kernel	CtrlAltDel	0x113be	Kernel/KeyDev.HC#L128			
+Kernel	CtrlAltC	0x113d6	Kernel/KeyDev.HC#L133			
+Kernel	CtrlAltD	0x113ee	Kernel/KeyDev.HC#L138			
+Kernel	CtrlAltF	0x11446	Kernel/KeyDev.HC#L148			
+Kernel	CtrlAltM	0x11476	Kernel/KeyDev.HC#L153			
+Kernel	CtrlAltN	0x11496	Kernel/KeyDev.HC#L158			
+Kernel	CtrlAltT	0x114ae	Kernel/KeyDev.HC#L163			
+Kernel	CtrlAltV	0x114c6	Kernel/KeyDev.HC#L168			
+Kernel	CtrlAltX	0x114d6	Kernel/KeyDev.HC#L173			
+Kernel	CtrlAltCBSet	0x114ee	Kernel/KeyDev.HC#L178			
+Kernel	KeyDevInit	0x1160e	Kernel/KeyDev.HC#L201			
+Kernel	_TEST_EXCEPT	0x1183e	Kernel/KExcept.HC#L3			
+Kernel	_TAKE_EXCEPT	0x11875	Kernel/KExcept.HC#L19			
+Kernel	_SAVE_EXCEPT_REGS	0x11887	Kernel/KExcept.HC#L25			
+Kernel	PutExcept	0x118b3	Kernel/KExcept.HC#L45			
+Kernel	SysTry	0x11983	Kernel/KExcept.HC#L64			
+Kernel	SysUntry	0x11a23	Kernel/KExcept.HC#L77			
+Kernel	throw	0x11a5b	Kernel/KExcept.HC#L84			
+Kernel	Break	0x11c33	Kernel/KExcept.HC#L117			
+Kernel	BreakLock	0x11ca3	Kernel/KExcept.HC#L131			
+Kernel	BreakUnlock	0x11cdb	Kernel/KExcept.HC#L137			
+Kernel	NORMAL_KEY_SCAN_DECODE_TABLE	0x11d3b	Kernel/SerialDev/Keyboard.HC#L2			
+Kernel	SHIFT_KEY_SCAN_DECODE_TABLE	0x11d8b	Kernel/SerialDev/Keyboard.HC#L8			
+Kernel	CTRL_KEY_SCAN_DECODE_TABLE	0x11ddb	Kernel/SerialDev/Keyboard.HC#L14			
+Kernel	KbdCmdSend	0x11e2b	Kernel/SerialDev/Keyboard.HC#L24			
+Kernel	KbdCmdRead	0x11ea3	Kernel/SerialDev/Keyboard.HC#L36			
+Kernel	KbdCmdFlush	0x11f0b	Kernel/SerialDev/Keyboard.HC#L45			
+Kernel	KbdLEDsSet	0x11f5b	Kernel/SerialDev/Keyboard.HC#L52			
+Kernel	KbdMsCmdAck	0x11ff3	Kernel/SerialDev/Keyboard.HC#L65			
+Kernel	KbdTypeMatic	0x120ab	Kernel/SerialDev/Keyboard.HC#L86			
+Kernel	Char2ScanCode	0x12123	Kernel/SerialDev/Keyboard.HC#L100	src/devices.zig#L60	0x4336a	unseen
+Kernel	ScanCode2Char	0x1226b	Kernel/SerialDev/Keyboard.HC#L136	src/devices.zig#L56	0x4342c	yes
+Kernel	scan_code_map	0x122f3				
+Kernel	num_lock_map	0x123f3				
+Kernel	Char2KeyName	0x124f3	Kernel/SerialDev/Keyboard.HC#L201			
+Kernel	ScanCode2KeyName	0x126cb	Kernel/SerialDev/Keyboard.HC#L248			
+Kernel	KbdBuildSC	0x12d8b	Kernel/SerialDev/Keyboard.HC#L301			
+Kernel	KbdPktRead	0x13173	Kernel/SerialDev/Keyboard.HC#L388			
+Kernel	IRQKbd	0x1327b	Kernel/SerialDev/Keyboard.HC#L411			
+Kernel	KbdInit	0x132d3	Kernel/SerialDev/Keyboard.HC#L424			
+Kernel	KbdHndlr	0x1337b	Kernel/SerialDev/Keyboard.HC#L441			
+Kernel	KbdMsgsQue	0x134ab	Kernel/SerialDev/Keyboard.HC#L467			
+Kernel	KbdMsEvtTime	0x13533	Kernel/SerialDev/Keyboard.HC#L486			
+Kernel	GridInit	0x1355b	Kernel/SerialDev/Mouse.HC#L1	src/mouse.zig#L10	0x4256c	yes
+Kernel	MsUpdate	0x1360b	Kernel/SerialDev/Mouse.HC#L9	src/mouse.zig#L66	0x42629	yes
+Kernel	MsSet	0x138d3	Kernel/SerialDev/Mouse.HC#L42			
+Kernel	MsInit	0x13a13	Kernel/SerialDev/Mouse.HC#L63	src/mouse.zig#L18	0x425b1	yes
+Kernel	MsHardPktRead	0x13b03	Kernel/SerialDev/Mouse.HC#L78			
+Kernel	IRQMsHard	0x13ba3	Kernel/SerialDev/Mouse.HC#L90			
+Kernel	MsHardGetType	0x13bfb	Kernel/SerialDev/Mouse.HC#L103			
+Kernel	MsHardRst	0x13c3b	Kernel/SerialDev/Mouse.HC#L114			
+Kernel	MsHardSpeedSet	0x13eab	Kernel/SerialDev/Mouse.HC#L186			
+Kernel	MsHardSetPre	0x13f4b	Kernel/SerialDev/Mouse.HC#L196			
+Kernel	MsHardSetPost	0x13f8b	Kernel/SerialDev/Mouse.HC#L203			
+Kernel	MsHardHndlr	0x1418b	Kernel/SerialDev/Mouse.HC#L235			
+Kernel	MsHardSet	0x142cb	Kernel/SerialDev/Mouse.HC#L272			
+Kernel	KbdMsRst	0x14393	Kernel/SerialDev/Mouse.HC#L284			
+Kernel	MsHardDrvrInstall	0x143db	Kernel/SerialDev/Mouse.HC#L294			
+Kernel	KbdMsHndlr	0x144ab	Kernel/SerialDev/Mouse.HC#L313			
+Kernel	KbdMsInit	0x1458b	Kernel/SerialDev/Mouse.HC#L348			
+Kernel	InputFilterTask	0x146fb	Kernel/SerialDev/Message.HC#L1			
+Kernel	ScanMsg	0x1486b	Kernel/SerialDev/Message.HC#L37			
+Kernel	FlushMsgs	0x14983	Kernel/SerialDev/Message.HC#L87			
+Kernel	GetMsg	0x149bb	Kernel/SerialDev/Message.HC#L95			
+Kernel	ScanChar	0x14a2b	Kernel/SerialDev/Message.HC#L110			
+Kernel	ScanKey	0x14a7b	Kernel/SerialDev/Message.HC#L123			
+Kernel	GetKey	0x14b13	Kernel/SerialDev/Message.HC#L142			
+Kernel	GetChar	0x14c6b	Kernel/SerialDev/Message.HC#L182			
+Kernel	GetStr	0x14ccb	Kernel/SerialDev/Message.HC#L193			
+Kernel	GetS	0x14d4b	Kernel/SerialDev/Message.HC#L209			
+Kernel	QSortI64	0x14e6b	Kernel/QSort.HC#L1			
+Kernel	QSort2a	0x14f7b	Kernel/QSort.HC#L32			
+Kernel	QSort2b	0x15083	Kernel/QSort.HC#L55			
+Kernel	QSort	0x151cb	Kernel/QSort.HC#L85			
+Kernel	Exit	0x1523b	Kernel/KTask.HC#L1			
+Kernel	TaskValidate	0x1537b	Kernel/KTask.HC#L22			
+Kernel	BirthWait	0x153b3	Kernel/KTask.HC#L31			
+Kernel	DeathWait	0x153fb	Kernel/KTask.HC#L38			
+Kernel	Kill	0x1545b	Kernel/KTask.HC#L48			
+Kernel	Suspend	0x15523	Kernel/KTask.HC#L77			
+Kernel	IsSuspended	0x1557b	Kernel/KTask.HC#L91			
+Kernel	TaskStkNew	0x155b3	Kernel/KTask.HC#L100			
+Kernel	CallStkGrow	0x15613				
+Kernel	TaskInit	0x15753	Kernel/KTask.HC#L182			
+Kernel	Spawn	0x1599b	Kernel/KTask.HC#L242			
+Kernel	TaskDerivedValsUpdate	0x15b2b	Kernel/KTask.HC#L286			
+Kernel	ExeCmdLine	0x15b9b	Kernel/KTask.HC#L302			
+Kernel	SrvTaskCont	0x15e2b	Kernel/KTask.HC#L368			
+Kernel	UserTaskCont	0x15eb3	Kernel/KTask.HC#L384			
+Kernel	SrvCmdLine	0x15f8b	Kernel/KTask.HC#L406			
+Kernel	UserCmdLine	0x15fcb	Kernel/KTask.HC#L414			
+Kernel	User	0x16023	Kernel/KTask.HC#L424			
+Kernel	TaskDel	0x1609b	Kernel/KTask.HC#L437			
+Kernel	TaskEnd	0x160cb	Kernel/KTask.HC#L445			
+Kernel	TaskKillDying	0x16313	Kernel/KTask.HC#L528			
+Kernel	JobDel	0x163b3	Kernel/Job.HC#L1			
+Kernel	JobQueDel	0x163d3	Kernel/Job.HC#L7			
+Kernel	JobCtrlInit	0x16413	Kernel/Job.HC#L18			
+Kernel	TaskRstAwaitingMsg	0x16443	Kernel/Job.HC#L25			
+Kernel	TaskExe	0x16483	Kernel/Job.HC#L39			
+Kernel	TaskText	0x1658b	Kernel/Job.HC#L75			
+Kernel	TaskMsg	0x16703	Kernel/Job.HC#L119			
+Kernel	JobResScan	0x16883	Kernel/Job.HC#L164			
+Kernel	JobResGet	0x1694b	Kernel/Job.HC#L199			
+Kernel	TaskWait	0x169cb	Kernel/Job.HC#L221			
+Kernel	PostMsg	0x16a53	Kernel/Job.HC#L242			
+Kernel	PostMsgWait	0x16ac3	Kernel/Job.HC#L253			
+Kernel	Msg	0x16b0b	Kernel/Job.HC#L259			
+Kernel	JobRunOne	0x16b43	Kernel/Job.HC#L269			
+Kernel	JobsHndlr	0x16edb	Kernel/Job.HC#L349			
+Kernel	PopUp	0x16f7b	Kernel/Job.HC#L376			
+Kernel	PopUpPrint	0x17053	Kernel/Job.HC#L397			
+Kernel	Adam	0x170a3	Kernel/Job.HC#L406			
+Kernel	AdamLog	0x1714b	Kernel/Job.HC#L423			
+Kernel	AdamErr	0x171cb	Kernel/Job.HC#L433			
+Kernel	XTalk	0x1728b	Kernel/Job.HC#L445			
+Kernel	XTalkWait	0x17313	Kernel/Job.HC#L454			
+Kernel	InStr	0x173ab	Kernel/Job.HC#L464			
+Kernel	InFile	0x17413	Kernel/Job.HC#L474			
+Kernel	In	0x17483	Kernel/Job.HC#L482			
+Kernel	XTalkStr	0x174eb	Kernel/Job.HC#L489			
+Kernel	XTalkStrWait	0x17533	Kernel/Job.HC#L496			
+Kernel	SYS_PCIBIOS_SERVICE_DIR	0x17583	Kernel/PCIBIOS.HC#L4			
+Kernel	sys_pci_services	0x17587				
+Kernel	SYS_PCI_SERVICES	0x17587	Kernel/PCIBIOS.HC#L5			
+Kernel	SYS_FIND_PCIBIOS_SERVICE_DIR	0x1758b	Kernel/PCIBIOS.HC#L7			
+Kernel	SYS_FIND_PCI_SERVICES	0x175d9	Kernel/PCIBIOS.HC#L37			
+Kernel	SYS_PCIBIOS_SERVICE_CALL	0x175f6	Kernel/PCIBIOS.HC#L46			
+Kernel	c32_eax	0x17615				
+Kernel	C32_EAX	0x17615	Kernel/PCIBIOS.HC#L58			
+Kernel	c32_ebx	0x17619				
+Kernel	C32_EBX	0x17619	Kernel/PCIBIOS.HC#L59			
+Kernel	c32_ecx	0x1761d				
+Kernel	C32_ECX	0x1761d	Kernel/PCIBIOS.HC#L60			
+Kernel	c32_edx	0x17621				
+Kernel	C32_EDX	0x17621	Kernel/PCIBIOS.HC#L61			
+Kernel	c32_esi	0x17625				
+Kernel	C32_ESI	0x17625	Kernel/PCIBIOS.HC#L62			
+Kernel	C32_EDI	0x17629	Kernel/PCIBIOS.HC#L63			
+Kernel	c32_edi	0x17629				
+Kernel	c32_eflags	0x1762d				
+Kernel	C32_EFLAGS	0x1762d	Kernel/PCIBIOS.HC#L64			
+Kernel	C32_RSP	0x17631	Kernel/PCIBIOS.HC#L66			
+Kernel	_FAR_CALL32	0x17639	Kernel/PCIBIOS.HC#L68			
+Kernel	C32_ADD	0x176e4	Kernel/PCIBIOS.HC#L122			
+Kernel	PCIReadU8	0x17751	Kernel/PCIBIOS.HC#L163			
+Kernel	PCIReadU16	0x177f1	Kernel/PCIBIOS.HC#L182			
+Kernel	PCIReadU32	0x17891	Kernel/PCIBIOS.HC#L201			
+Kernel	PCIWriteU8	0x17931	Kernel/PCIBIOS.HC#L220			
+Kernel	PCIWriteU16	0x179c1	Kernel/PCIBIOS.HC#L235			
+Kernel	PCIWriteU32	0x17a51	Kernel/PCIBIOS.HC#L250			
+Kernel	PCIClassFind	0x17ae1	Kernel/PCIBIOS.HC#L265			
+Kernel	COREAP_16BIT_INIT	0x17ba0	Kernel/MultiProc.HC#L8			
+Kernel	COREAP_16BIT_INIT_END	0x17bd1	Kernel/MultiProc.HC#L26			
+Kernel	TSSBusy	0x17c52	Kernel/MultiProc.HC#L71			
+Kernel	TSSNew	0x17c8a	Kernel/MultiProc.HC#L76			
+Kernel	CPUStructInit	0x17e5a	Kernel/MultiProc.HC#L116			
+Kernel	MPInt	0x17efa	Kernel/MultiProc.HC#L132			
+Kernel	MPIntAll	0x17fa2	Kernel/MultiProc.HC#L149			
+Kernel	MPNMInt	0x17ff2	Kernel/MultiProc.HC#L159			
+Kernel	MPHalt	0x18012	Kernel/MultiProc.HC#L164			
+Kernel	MPAPICInit	0x18032	Kernel/MultiProc.HC#L171			
+Kernel	CoreAPSethTask	0x180fa	Kernel/MultiProc.HC#L194			
+Kernel	JobQue	0x18172	Kernel/MultiProc.HC#L213			
+Kernel	SpawnQue	0x1827a	Kernel/MultiProc.HC#L247			
+Kernel	CoreAPSethInit	0x1833a	Kernel/MultiProc.HC#L275			
+Kernel	Core0StartMP	0x1836a	Kernel/MultiProc.HC#L283			
+Kernel	Core0Init	0x1861a	Kernel/MultiProc.HC#L354			
+Kernel	IntMPCrash	0x186c2	Kernel/MultiProc.HC#L379			
+Kernel	EdLiteUpdate	0x18782	Kernel/EdLite.HC#L7			
+Kernel	EdLite	0x1892a	Kernel/EdLite.HC#L58			
+Kernel	ToFileLine	0x192e2	Kernel/EdLite.HC#L303			
+Kernel	EdLiteFileLine	0x19362	Kernel/EdLite.HC#L316			
+Kernel	FixSet	0x193b2	Kernel/EdLite.HC#L327			
+Kernel	Fix	0x19422	Kernel/EdLite.HC#L337			
+Kernel	FileExtDot	0x1949a	Kernel/BlkDev/DskStrA.HC#L1	src/names.zig#L8	0x427b6	yes
+Kernel	FileExtRem	0x194da	Kernel/BlkDev/DskStrA.HC#L10	src/names.zig#L15	0x427e5	yes
+Kernel	IsDotZ	0x1952a	Kernel/BlkDev/DskStrA.HC#L22	src/names.zig#L34	0x4282a	yes
+Kernel	IsDotC	0x19592	Kernel/BlkDev/DskStrA.HC#L31	src/names.zig#L37	0x42873	yes
+Kernel	FilesFindMatch	0x195fa	Kernel/BlkDev/DskStrA.HC#L40			
+Kernel	DirNameAbs	0x198a2	Kernel/BlkDev/DskStrA.HC#L108			
+Kernel	FileNameAbs	0x19baa	Kernel/BlkDev/DskStrA.HC#L171			
+Kernel	ExtChg	0x19d42	Kernel/BlkDev/DskStrA.HC#L203			
+Kernel	ExtDft	0x19dd2	Kernel/BlkDev/DskStrA.HC#L212			
+Kernel	Cd2DirEntry	0x19e5a	Kernel/BlkDev/DskStrA.HC#L221			
+Kernel	FileAttr	0x19f0a	Kernel/BlkDev/DskStrA.HC#L238	src/names.zig#L40	0x42887	yes
+Kernel	FileNameChk	0x19f4a	Kernel/BlkDev/DskStrA.HC#L249	src/names.zig#L44	0x428c7	yes
+Kernel	ToggleZorNotZ	0x19fea	Kernel/BlkDev/DskStrA.HC#L265			
+Kernel	FileNameTmpTxt	0x1a05a	Kernel/BlkDev/DskStrA.HC#L276			
+Kernel	DirCur	0x1a09a	Kernel/BlkDev/DskStrA.HC#L281			
+Kernel	DirFile	0x1a11a	Kernel/BlkDev/DskStrA.HC#L294			
+Kernel	DskCacheInit	0x1a2e2	Kernel/BlkDev/DskCache.HC#L1			
+Kernel	DskCacheHash	0x1a45a	Kernel/BlkDev/DskCache.HC#L40	src/cache.zig#L57	0x42a94	unseen
+Kernel	DskCacheQueRem	0x1a48a	Kernel/BlkDev/DskCache.HC#L46	src/cache.zig#L63	0x42b1e	yes
+Kernel	DskCacheQueIns	0x1a4ca	Kernel/BlkDev/DskCache.HC#L53	src/cache.zig#L69	0x42b4a	unseen
+Kernel	DskCacheFind	0x1a522	Kernel/BlkDev/DskCache.HC#L64	src/cache.zig#L60	0x42ab2	unseen
+Kernel	DskCacheAdd	0x1a572	Kernel/BlkDev/DskCache.HC#L76	src/cache.zig#L78	0x42bc0	yes
+Kernel	DskCacheInvalidate2	0x1a622	Kernel/BlkDev/DskCache.HC#L97	src/cache.zig#L92	0x42cfd	yes
+Kernel	RCache	0x1a6ca	Kernel/BlkDev/DskCache.HC#L119	src/cache.zig#L110	0x42d80	yes
+Kernel	ATABlkSel	0x1a7d2	Kernel/BlkDev/DskATA.HC#L1			
+Kernel	ATAWaitNotBUSY	0x1a91a	Kernel/BlkDev/DskATA.HC#L24			
+Kernel	ATAWaitDRQ	0x1a99a	Kernel/BlkDev/DskATA.HC#L36			
+Kernel	ATANop	0x1aa1a	Kernel/BlkDev/DskATA.HC#L48			
+Kernel	ATACmd	0x1aa9a	Kernel/BlkDev/DskATA.HC#L59			
+Kernel	ATAGetRes	0x1aada	Kernel/BlkDev/DskATA.HC#L67			
+Kernel	ATAPIWritePktWord	0x1ac32	Kernel/BlkDev/DskATA.HC#L106			
+Kernel	ATAPISetMaxSpeed	0x1ac92	Kernel/BlkDev/DskATA.HC#L118			
+Kernel	ATAPISeek	0x1ad42	Kernel/BlkDev/DskATA.HC#L131			
+Kernel	ATAPIStartStop	0x1adf2	Kernel/BlkDev/DskATA.HC#L144			
+Kernel	ATAGetDevId	0x1aeaa	Kernel/BlkDev/DskATA.HC#L163			
+Kernel	ATAReadNativeMax	0x1afc2	Kernel/BlkDev/DskATA.HC#L194			
+Kernel	ATAPIReadCapacity	0x1b2b2	Kernel/BlkDev/DskATA.HC#L257			
+Kernel	ATAPIReadTrackInfo	0x1b3e2	Kernel/BlkDev/DskATA.HC#L281			
+Kernel	ATAInit	0x1b4f2	Kernel/BlkDev/DskATA.HC#L307			
+Kernel	ATAPIWaitReady	0x1b5c2	Kernel/BlkDev/DskATA.HC#L337			
+Kernel	ATAReadBlks	0x1b632	Kernel/BlkDev/DskATA.HC#L353			
+Kernel	ATAProbe	0x1b70a	Kernel/BlkDev/DskATA.HC#L376			
+Kernel	ATAPIReadBlks2	0x1b782	Kernel/BlkDev/DskATA.HC#L388			
+Kernel	ATAPIReadBlks	0x1b8d2	Kernel/BlkDev/DskATA.HC#L416			
+Kernel	ATARBlks	0x1ba72	Kernel/BlkDev/DskATA.HC#L445			
+Kernel	ATAWriteBlks	0x1baf2	Kernel/BlkDev/DskATA.HC#L464			
+Kernel	ATAPISync	0x1bc3a	Kernel/BlkDev/DskATA.HC#L504			
+Kernel	ATAPIClose	0x1bd0a	Kernel/BlkDev/DskATA.HC#L524			
+Kernel	ATAPIWriteBlks	0x1bdba	Kernel/BlkDev/DskATA.HC#L538			
+Kernel	ATAWBlks	0x1bfe2	Kernel/BlkDev/DskATA.HC#L582			
+Kernel	BootDVDProbe	0x1c0ca	Kernel/BlkDev/DskATAId.HC#L1			
+Kernel	BootDVDProbeAll	0x1c292	Kernel/BlkDev/DskATAId.HC#L29			
+Kernel	ATARepEntry	0x1c50a	Kernel/BlkDev/DskATAId.HC#L91			
+Kernel	ATARepExitAllApplications	0x1c70a	Kernel/BlkDev/DskATAId.HC#L123			
+Kernel	ATARep	0x1c7d2	Kernel/BlkDev/DskATAId.HC#L134			
+Kernel	ATARepFind	0x1cbda	Kernel/BlkDev/DskATAId.HC#L197			
+Kernel	ATAIDDrvs	0x1cc0a	Kernel/BlkDev/DskATAId.HC#L207			
+Kernel	ATAMount	0x1cd9a	Kernel/BlkDev/DskATAId.HC#L248			
+Kernel	MountIDEAuto	0x1ce3a	Kernel/BlkDev/DskATAId.HC#L263			
+Kernel	BlkDevLock	0x1cf82	Kernel/BlkDev/DskBlkDev.HC#L1			
+Kernel	BlkDevUnlock	0x1cfda	Kernel/BlkDev/DskBlkDev.HC#L15			
+Kernel	BlkDevInit	0x1d042	Kernel/BlkDev/DskBlkDev.HC#L31			
+Kernel	BlkDevsRelease	0x1d56a	Kernel/BlkDev/DskBlkDev.HC#L114			
+Kernel	BlkDevNextFreeSlot	0x1d5ba	Kernel/BlkDev/DskBlkDev.HC#L125			
+Kernel	BlkDevDel	0x1d6a2	Kernel/BlkDev/DskBlkDev.HC#L159			
+Kernel	BlkDevChk	0x1d6e2	Kernel/BlkDev/DskBlkDev.HC#L168			
+Kernel	Let2BlkDev	0x1d73a	Kernel/BlkDev/DskBlkDev.HC#L180			
+Kernel	DrvLock	0x1d77a	Kernel/BlkDev/DskDrv.HC#L1			
+Kernel	DrvUnlock	0x1d7d2	Kernel/BlkDev/DskDrv.HC#L14			
+Kernel	DrvsRelease	0x1d82a	Kernel/BlkDev/DskDrv.HC#L27			
+Kernel	DrvMakeFreeSlot	0x1d87a	Kernel/BlkDev/DskDrv.HC#L38			
+Kernel	DrvNextFreeLet	0x1d8ea	Kernel/BlkDev/DskDrv.HC#L51			
+Kernel	DrvDel	0x1d992	Kernel/BlkDev/DskDrv.HC#L69			
+Kernel	DrvBlkDevDel	0x1d9e2	Kernel/BlkDev/DskDrv.HC#L78			
+Kernel	DrvFATBlkAlloc	0x1da2a	Kernel/BlkDev/DskDrv.HC#L89			
+Kernel	DrvFATBlkClean	0x1da8a	Kernel/BlkDev/DskDrv.HC#L99			
+Kernel	DrvFATBlkSet	0x1db3a	Kernel/BlkDev/DskDrv.HC#L117			
+Kernel	DrvChk	0x1dc12	Kernel/BlkDev/DskDrv.HC#L142			
+Kernel	Drv2Let	0x1dc52	Kernel/BlkDev/DskDrv.HC#L153			
+Kernel	Let2Let	0x1dc7a	Kernel/BlkDev/DskDrv.HC#L161			
+Kernel	Let2BlkDevType	0x1dcda	Kernel/BlkDev/DskDrv.HC#L172			
+Kernel	Let2Drv	0x1dd62	Kernel/BlkDev/DskDrv.HC#L188			
+Kernel	DrvIsWritable	0x1dde2	Kernel/BlkDev/DskDrv.HC#L206			
+Kernel	DskCacheInvalidate	0x1de32	Kernel/BlkDev/DskDrv.HC#L218			
+Kernel	DskChg	0x1df0a	Kernel/BlkDev/DskDrv.HC#L237			
+Kernel	DrvMap	0x1df6a	Kernel/BlkDev/DskDrv.HC#L252			
+Kernel	Drv	0x1dfc2	Kernel/BlkDev/DskDrv.HC#L263			
+Kernel	DrvSerialNum	0x1e0c2	Kernel/BlkDev/DskDrv.HC#L288			
+Kernel	DrvModelNum	0x1e14a	Kernel/BlkDev/DskDrv.HC#L303			
+Kernel	blkdev_text_attr	0x1e1d2				
+Kernel	drv_text_attr	0x1e1d8				
+Kernel	DrvTextAttrGet	0x1e1db	Kernel/BlkDev/DskDrv.HC#L321			
+Kernel	DrvRep	0x1e253	Kernel/BlkDev/DskDrv.HC#L331			
+Kernel	BlkWriteZero	0x1e49b	Kernel/BlkDev/DskBlk.HC#L2			
+Kernel	BlkRead	0x1e593	Kernel/BlkDev/DskBlk.HC#L31			
+Kernel	BlkWrite	0x1e753	Kernel/BlkDev/DskBlk.HC#L71			
+Kernel	ClusNumNext	0x1e91b	Kernel/BlkDev/DskClus.HC#L1			
+Kernel	Clus2Blk	0x1ea43	Kernel/BlkDev/DskClus.HC#L31			
+Kernel	ClusBlkRead	0x1eaa3	Kernel/BlkDev/DskClus.HC#L44			
+Kernel	ClusRead	0x1ec23	Kernel/BlkDev/DskClus.HC#L81			
+Kernel	ClusBlkWrite	0x1ec5b	Kernel/BlkDev/DskClus.HC#L86			
+Kernel	ClusWrite	0x1edd3	Kernel/BlkDev/DskClus.HC#L123			
+Kernel	ClusAlloc	0x1ee0b	Kernel/BlkDev/DskClus.HC#L128			
+Kernel	CFileNameTo	0x1eea3	Kernel/BlkDev/DskStrB.HC#L1	src/names.zig#L56	0x42925	yes
+Kernel	Name2DirClus	0x1eedb	Kernel/BlkDev/DskStrB.HC#L10			
+Kernel	Name2ParentDirClus	0x1f093	Kernel/BlkDev/DskStrB.HC#L50			
+Kernel	BlkDevLockFwdingSet	0x1f263	Kernel/BlkDev/DskAddDev.HC#L1			
+Kernel	BlkDevAdd	0x1f303	Kernel/BlkDev/DskAddDev.HC#L27			
+Kernel	DrvEnable	0x1f75b	Kernel/BlkDev/DskAddDev.HC#L170			
+Kernel	SysGetI64	0x1f7b3	Kernel/BlkDev/DskAddDev.HC#L179			
+Kernel	GetBaseUnit	0x1f7eb	Kernel/BlkDev/DskAddDev.HC#L186			
+Kernel	BlkDevsInitAll	0x1f9eb	Kernel/BlkDev/DskAddDev.HC#L225			
+Kernel	DirNew	0x1fadb	Kernel/BlkDev/DskDirA.HC#L1			
+Kernel	DirEntryDel	0x1fb6b	Kernel/BlkDev/DskDirA.HC#L14			
+Kernel	DirEntryDel2	0x1fb93	Kernel/BlkDev/DskDirA.HC#L23			
+Kernel	DirTreeDel	0x1fbc3	Kernel/BlkDev/DskDirA.HC#L33			
+Kernel	DirTreeDel2	0x1fc03	Kernel/BlkDev/DskDirA.HC#L46			
+Kernel	DirEntryCompareName	0x1fc43	Kernel/BlkDev/DskDirA.HC#L59	src/names.zig#L74	0x4296d	yes
+Kernel	DirEntryCompareClus	0x1fd03	Kernel/BlkDev/DskDirA.HC#L81	src/names.zig#L64	0x42a86	yes
+Kernel	DirFilesSort	0x1fd23	Kernel/BlkDev/DskDirA.HC#L89			
+Kernel	DirFilesFlatten	0x1fe5b	Kernel/BlkDev/DskDirA.HC#L133			
+Kernel	PutFileLink	0x1feeb	Kernel/BlkDev/DskDirA.HC#L160			
+Kernel	PutDirLink	0x200d3	Kernel/BlkDev/DskDirA.HC#L197			
+Kernel	RedSeaFreeFreeLst	0x2016b	Kernel/BlkDev/FileSysRedSea.HC#L3			
+Kernel	RedSeaFreeLstBuild	0x20213	Kernel/BlkDev/FileSysRedSea.HC#L24			
+Kernel	RedSeaInit	0x2038b	Kernel/BlkDev/FileSysRedSea.HC#L58			
+Kernel	RedSeaValidate	0x204bb	Kernel/BlkDev/FileSysRedSea.HC#L82			
+Kernel	RedSeaFmt	0x20523	Kernel/BlkDev/FileSysRedSea.HC#L94			
+Kernel	RedSeaFileFind	0x207f3	Kernel/BlkDev/FileSysRedSea.HC#L155			
+Kernel	RedSeaFileRead	0x20a33	Kernel/BlkDev/FileSysRedSea.HC#L207			
+Kernel	RedSeaCd	0x20b9b	Kernel/BlkDev/FileSysRedSea.HC#L236			
+Kernel	RedSeaFreeClus	0x20c3b	Kernel/BlkDev/FileSysRedSea.HC#L248			
+Kernel	RedSeaAllocClus	0x20e93	Kernel/BlkDev/FileSysRedSea.HC#L300			
+Kernel	RedSeaDirNew	0x210ab	Kernel/BlkDev/FileSysRedSea.HC#L350			
+Kernel	RedSeaFilesDel	0x21663	Kernel/BlkDev/FileSysRedSea.HC#L456			
+Kernel	RedSeaFileWrite	0x218c3	Kernel/BlkDev/FileSysRedSea.HC#L509			
+Kernel	RedSeaFilesFind	0x21a0b	Kernel/BlkDev/FileSysRedSea.HC#L537			
+Kernel	RedSeaMkDir	0x21d0b	Kernel/BlkDev/FileSysRedSea.HC#L602			
+Kernel	CDate2Dos	0x21e93	Kernel/BlkDev/FileSysFAT.HC#L1			
+Kernel	Dos2CDate	0x21f0b	Kernel/BlkDev/FileSysFAT.HC#L9			
+Kernel	FAT32Init	0x21f8b	Kernel/BlkDev/FileSysFAT.HC#L22			
+Kernel	FAT32Fmt	0x2211b	Kernel/BlkDev/FileSysFAT.HC#L48			
+Kernel	FATNameTo	0x22503	Kernel/BlkDev/FileSysFAT.HC#L118			
+Kernel	FATNameXSum	0x2260b	Kernel/BlkDev/FileSysFAT.HC#L145			
+Kernel	FATFromName	0x22673	Kernel/BlkDev/FileSysFAT.HC#L156			
+Kernel	fat_long_name_map	0x22743				
+Kernel	DirLongNameFill	0x22750	Kernel/BlkDev/FileSysFAT.HC#L187			
+Kernel	FAT32CDirFill	0x22880	Kernel/BlkDev/FileSysFAT.HC#L214			
+Kernel	FAT32DirFill	0x22908	Kernel/BlkDev/FileSysFAT.HC#L229			
+Kernel	FAT32FileFind	0x22c18	Kernel/BlkDev/FileSysFAT.HC#L286			
+Kernel	FAT32FileRead	0x22f38	Kernel/BlkDev/FileSysFAT.HC#L355			
+Kernel	FAT32Cd	0x230c0	Kernel/BlkDev/FileSysFAT.HC#L387			
+Kernel	FAT32FreeClus	0x23158	Kernel/BlkDev/FileSysFAT.HC#L399			
+Kernel	FAT32AllocClus	0x23360	Kernel/BlkDev/FileSysFAT.HC#L442			
+Kernel	FAT32AllocContiguousClus	0x235f0	Kernel/BlkDev/FileSysFAT.HC#L500			
+Kernel	FAT32DirNew	0x238e0	Kernel/BlkDev/FileSysFAT.HC#L562			
+Kernel	FAT32FilesDel	0x24318	Kernel/BlkDev/FileSysFAT.HC#L712			
+Kernel	FAT32FileWrite	0x247d0	Kernel/BlkDev/FileSysFAT.HC#L799			
+Kernel	FAT32FilesFind	0x24938	Kernel/BlkDev/FileSysFAT.HC#L832			
+Kernel	FAT32MkDir	0x24d28	Kernel/BlkDev/FileSysFAT.HC#L919			
+Kernel	DirContextDel	0x24ec0	Kernel/BlkDev/DskDirContext.HC#L1			
+Kernel	DirContextNew	0x24f70	Kernel/BlkDev/DskDirContext.HC#L23			
+Kernel	FilesFind2	0x25218	Kernel/BlkDev/DskFind.HC#L1			
+Kernel	FilesFind	0x25308	Kernel/BlkDev/DskFind.HC#L27			
+Kernel	FileFind	0x253a8	Kernel/BlkDev/DskFind.HC#L54			
+Kernel	HomeSet	0x25830	Kernel/BlkDev/DskDirB.HC#L1			
+Kernel	Cd	0x25868	Kernel/BlkDev/DskDirB.HC#L9			
+Kernel	IsDir	0x25c58	Kernel/BlkDev/DskDirB.HC#L87			
+Kernel	Dir	0x25cd8	Kernel/BlkDev/DskDirB.HC#L102			
+Kernel	DirMk	0x25fc0	Kernel/BlkDev/DskDirB.HC#L162			
+Kernel	FileRead	0x26138	Kernel/BlkDev/DskFile.HC#L1			
+Kernel	FileWrite	0x264e0	Kernel/BlkDev/DskFile.HC#L79			
+Kernel	FSize	0x266b0	Kernel/BlkDev/DskCFile.HC#L1			
+Kernel	FOpen	0x266d0	Kernel/BlkDev/DskCFile.HC#L9			
+Kernel	FClose	0x26960	Kernel/BlkDev/DskCFile.HC#L73			
+Kernel	FSetClus	0x26a30	Kernel/BlkDev/DskCFile.HC#L99			
+Kernel	FBlkRead	0x26b58	Kernel/BlkDev/DskCFile.HC#L129			
+Kernel	FBlkWrite	0x26d58	Kernel/BlkDev/DskCFile.HC#L181			
+Kernel	CopySingleZ	0x27048	Kernel/BlkDev/DskCopy.HC#L1			
+Kernel	CopySingle	0x27168	Kernel/BlkDev/DskCopy.HC#L23			
+Kernel	Del	0x273f0	Kernel/BlkDev/DskCopy.HC#L82			
+Kernel	ISOInit	0x274d8	Kernel/BlkDev/DskCDDVD.HC#L1			
+Kernel	DVDImageRead	0x27a68	Kernel/BlkDev/DskCDDVD.HC#L65			
+Kernel	DVDImageWriteTask	0x27c38	Kernel/BlkDev/DskCDDVD.HC#L113			
+Kernel	DVDImageWrite	0x27d18	Kernel/BlkDev/DskCDDVD.HC#L143			
+Kernel	DrvTypeSet	0x280d8	Kernel/BlkDev/DskFmt.HC#L1			
+Kernel	Fmt	0x282a8	Kernel/BlkDev/DskFmt.HC#L55			
+Kernel	HasLower	0x28410	Kernel/FunSeg.HC#L1			
+Kernel	HashFunSegFind	0x28450	Kernel/FunSeg.HC#L10			
+Kernel	FunSegFind	0x28580	Kernel/FunSeg.HC#L54			
+Kernel	FunSegCacheAdd	0x28688	Kernel/FunSeg.HC#L92			
+Kernel	FunSegCacheFind	0x28778	Kernel/FunSeg.HC#L114			
+Kernel	StrPrintFunSeg	0x28830	Kernel/FunSeg.HC#L134			
+Kernel	SrcLineNum	0x28ba8	Kernel/FunSeg.HC#L206			
+Kernel	SrcFileName	0x28d68	Kernel/FunSeg.HC#L261			
+Kernel	SrcEdLink	0x28ea0	Kernel/FunSeg.HC#L300			
+Kernel	PutSrcLink	0x28f38	Kernel/FunSeg.HC#L317			
+Kernel	E	0x28fd8	Kernel/FunSeg.HC#L332			
+Kernel	Man	0x29040	Kernel/FunSeg.HC#L346			
+Kernel	SysGlblsInit	0x290d8	Kernel/KMain.HC#L1			
+Kernel	SysGrInit	0x29348	Kernel/KMain.HC#L65	src/display.zig#L35	0x42e55	yes
+Kernel	TimersInit	0x29470	Kernel/KMain.HC#L89			
+Kernel	Reboot	0x29590	Kernel/KMain.HC#L122			
+Kernel	KMain	0x295d8	Kernel/KMain.HC#L135			
+Kernel	SYS_KERNEL_END	0x299c0	Kernel/KMain.HC#L230			
+Compiler	cmp_templates	0x20				
+Compiler	CMP_TEMPLATES	0x20	Compiler/Templates.HC#L3			
+Compiler	CMP_TEMPLATES_DONT_POP	0x19f	Compiler/Templates.HC#L172			
+Compiler	cmp_templates_dont_pop	0x19f				
+Compiler	CMP_TEMPLATES_DONT_PUSH	0x267	Compiler/Templates.HC#L259			
+Compiler	cmp_templates_dont_push	0x267				
+Compiler	CMP_TEMPLATES_DONT_PUSH_POP	0x39d	Compiler/Templates.HC#L384			
+Compiler	cmp_templates_dont_push_pop	0x39d				
+Compiler	CMP_TEMPLATES_DONT_PUSH2	0x429	Compiler/Templates.HC#L446			
+Compiler	cmp_templates_dont_push2	0x429				
+Compiler	cmp	0x4e8				
+Compiler	internal_types_table	0x700				
+Compiler	intermediate_code_table	0x7b0				
+Compiler	CmpLoadDefines	0x1902	Compiler/CInit.HC#L204			
+Compiler	CmpFillTables	0x1e4a	Compiler/CInit.HC#L239			
+Compiler	LexPutToken	0x2182	Compiler/CExcept.HC#L1			
+Compiler	LexPutLine	0x22b2	Compiler/CExcept.HC#L22			
+Compiler	LexPutPos	0x2352	Compiler/CExcept.HC#L50			
+Compiler	LexWarn	0x2422	Compiler/CExcept.HC#L65			
+Compiler	LexExcept	0x2502	Compiler/CExcept.HC#L81			
+Compiler	UndefinedExtern	0x25ea	Compiler/CExcept.HC#L98			
+Compiler	UnusedExternWarning	0x2632	Compiler/CExcept.HC#L104			
+Compiler	ParenWarning	0x267a	Compiler/CExcept.HC#L110			
+Compiler	ICClassPut	0x26ca	Compiler/CExcept.HC#L117			
+Compiler	ICArgPut	0x279a	Compiler/CExcept.HC#L141			
+Compiler	ICPut	0x2a92	Compiler/CExcept.HC#L184			
+Compiler	LexBackupLastChar	0x2f0a	Compiler/LexLib.HC#L1			
+Compiler	LexPush	0x2f52	Compiler/LexLib.HC#L12			
+Compiler	LexPopRestore	0x2faa	Compiler/LexLib.HC#L23			
+Compiler	LexPopNoRestore	0x301a	Compiler/LexLib.HC#L38			
+Compiler	MemberMetaData	0x304a	Compiler/LexLib.HC#L45	src/holyc.zig#L101	0x43f54	unseen
+Compiler	MemberMetaFind	0x3092	Compiler/LexLib.HC#L56	src/holyc.zig#L96	0x43f02	unseen
+Compiler	MemberFind	0x30da	Compiler/LexLib.HC#L67	src/holyc.zig#L105	0x43f6c	yes
+Compiler	MemberClassBaseFind	0x3142	Compiler/LexLib.HC#L87	src/holyc.zig#L120	0x43fca	yes
+Compiler	MemberAdd	0x318a	Compiler/LexLib.HC#L103			
+Compiler	MemberLstNew	0x334a	Compiler/LexLib.HC#L150			
+Compiler	MemberLstCmp	0x337a	Compiler/LexLib.HC#L157			
+Compiler	MemberLstDel	0x3472	Compiler/LexLib.HC#L183			
+Compiler	ClassMemberLstDel	0x352a	Compiler/LexLib.HC#L209			
+Compiler	MemberLstSize	0x357a	Compiler/LexLib.HC#L221			
+Compiler	LexExtStr	0x3652	Compiler/LexLib.HC#L248			
+Compiler	LexFilePush	0x3742	Compiler/Lex.HC#L1			
+Compiler	LexFilePop	0x37a2	Compiler/Lex.HC#L11			
+Compiler	CmpCtrlNew	0x381a	Compiler/Lex.HC#L28			
+Compiler	CmpCtrlDel	0x3942	Compiler/Lex.HC#L58			
+Compiler	CmpCtrlSize	0x39a2	Compiler/Lex.HC#L70			
+Compiler	lex_zeros	0x3a3c				
+Compiler	LexDollar	0x3a40	Compiler/Lex.HC#L93			
+Compiler	LexGetChar	0x3ab8	Compiler/Lex.HC#L107			
+Compiler	LexSkipEol	0x43d0	Compiler/Lex.HC#L264			
+Compiler	LexFirstRem	0x4400	Compiler/Lex.HC#L271			
+Compiler	LexIncludeStr	0x44c0	Compiler/Lex.HC#L293			
+Compiler	LexDocRead	0x4550	Compiler/Lex.HC#L305			
+Compiler	cmp_type_flags_src_code	0x45d8				
+Compiler	LexAttachDoc	0x45e0	Compiler/Lex.HC#L325			
+Compiler	LexInStr	0x4728	Compiler/Lex.HC#L367			
+Compiler	Lex	0x4a48	Compiler/Lex.HC#L441			
+Compiler	uasm	0x62f0				
+Compiler	HashEntrySize	0x6328	Compiler/CHash.HC#L1			
+Compiler	HashEntrySize2	0x6438	Compiler/CHash.HC#L33			
+Compiler	HashTableSize2	0x65e0	Compiler/CHash.HC#L72			
+Compiler	MapFileWrite	0x6650	Compiler/CHash.HC#L90			
+Compiler	InstEntriesCompare	0x6868	Compiler/UAsm.HC#L1			
+Compiler	InstEntryFind	0x6ac0	Compiler/UAsm.HC#L66			
+Compiler	UAsmHashLoad	0x6ee0	Compiler/UAsm.HC#L195			
+Compiler	Ui	0x70d0	Compiler/UAsm.HC#L245			
+Compiler	U	0x8728	Compiler/UAsm.HC#L653			
+Compiler	Un	0x87f8	Compiler/UAsm.HC#L668			
+Compiler	PrsPush	0x88d8	Compiler/PrsLib.HC#L1	src/holyc.zig#L128	0x43ff2	yes
+Compiler	PrsPop	0x8908	Compiler/PrsLib.HC#L6	src/holyc.zig#L131	0x44007	yes
+Compiler	PrsPush2	0x8930	Compiler/PrsLib.HC#L11	src/holyc.zig#L134	0x4401b	yes
+Compiler	PrsPop2	0x8968	Compiler/PrsLib.HC#L16	src/holyc.zig#L137	0x4403b	yes
+Compiler	PrsPopDeref	0x8998	Compiler/PrsLib.HC#L21	src/holyc.zig#L140	0x4405a	yes
+Compiler	PrsKeyWord	0x89d8	Compiler/PrsLib.HC#L31	src/holyc.zig#L148	0x44096	yes
+Compiler	PrsClassNew	0x8a18	Compiler/PrsLib.HC#L40			
+Compiler	PrsFunNew	0x8a80	Compiler/PrsLib.HC#L62			
+Compiler	ICAdd	0x8ae8	Compiler/PrsLib.HC#L79			
+Compiler	COCInit	0x8b90	Compiler/PrsLib.HC#L99			
+Compiler	COCPush	0x8bd0	Compiler/PrsLib.HC#L107			
+Compiler	COCPopNoFree	0x8c08	Compiler/PrsLib.HC#L114			
+Compiler	COCPop	0x8c38	Compiler/PrsLib.HC#L121			
+Compiler	COCAppend	0x8c58	Compiler/PrsLib.HC#L126			
+Compiler	COCMiscNew	0x8d00	Compiler/PrsLib.HC#L143			
+Compiler	COCGoToLabelFind	0x8d58	Compiler/PrsLib.HC#L152			
+Compiler	COCFloatConstFind	0x8db0	Compiler/PrsLib.HC#L164			
+Compiler	COCDel	0x8e80	Compiler/PrsLib.HC#L186			
+Compiler	COCHeaderPut	0x8fe8	Compiler/PrsLib.HC#L229			
+Compiler	COCCompile	0x90b0	Compiler/PrsLib.HC#L249			
+Compiler	AsmPrsInsFlags	0x93a8	Compiler/AsmInit.HC#L1			
+Compiler	AsmHashLoad	0x95e8	Compiler/AsmInit.HC#L50			
+Compiler	AOTStoreCodeU8	0x9d70	Compiler/AsmLib.HC#L1			
+Compiler	AOTStoreCodeU32	0x9e78	Compiler/AsmLib.HC#L30			
+Compiler	AOTStoreCodeU64	0x9fc0	Compiler/AsmLib.HC#L68			
+Compiler	AOTStoreCodeU8At	0xa108	Compiler/AsmLib.HC#L106			
+Compiler	AsmLexExpression	0xa1c0	Compiler/AsmLib.HC#L127			
+Compiler	AsmLineLst	0xa278	Compiler/AsmLib.HC#L147			
+Compiler	AsmResolve	0xa3c0	Compiler/AsmResolve.HC#L1			
+Compiler	AOTLocalsResolve	0xa608	Compiler/AsmResolve.HC#L43			
+Compiler	AOTGlblsResolve	0xa738	Compiler/AsmResolve.HC#L77			
+Compiler	AsmUnresolvedAdd	0xab68	Compiler/AsmResolve.HC#L189			
+Compiler	PrsAsmImm	0xac78	Compiler/Asm.HC#L1			
+Compiler	PrsAsmArg	0xada8	Compiler/Asm.HC#L35			
+Compiler	AsmMakeArgMask	0xb1d8	Compiler/Asm.HC#L177			
+Compiler	AsmStoreNum	0xb500	Compiler/Asm.HC#L268			
+Compiler	asm_seg_prefixes	0xb9a8				
+Compiler	PrsAsmInst	0xb9ae	Compiler/Asm.HC#L395			
+Compiler	PrsAsmDefine	0xcae6	Compiler/Asm.HC#L814			
+Compiler	PrsBinFile	0xcd86	Compiler/Asm.HC#L888			
+Compiler	PrsAsmBlk	0xce46	Compiler/Asm.HC#L904			
+Compiler	OptLabelFwd	0xd79e	Compiler/OptLib.HC#L1	src/holyc.zig#L158	0x440bf	yes
+Compiler	OptClassFwd	0xd7c6	Compiler/OptLib.HC#L9	src/holyc.zig#L163	0x440d1	yes
+Compiler	OptSetNOP1	0xd7ee	Compiler/OptLib.HC#L17	src/holyc.zig#L182	0x4415c	yes
+Compiler	OptSetNOP2	0xd81e	Compiler/OptLib.HC#L25	src/holyc.zig#L188	0x44175	yes
+Compiler	OptFree	0xd84e	Compiler/OptLib.HC#L33			
+Compiler	OptLag	0xd876	Compiler/OptLib.HC#L40	src/holyc.zig#L194	0x4418d	yes
+Compiler	OptLag1	0xd8a6	Compiler/OptLib.HC#L51	src/holyc.zig#L197	0x441b1	yes
+Compiler	OptLag2	0xd8de	Compiler/OptLib.HC#L62	src/holyc.zig#L200	0x441d9	yes
+Compiler	OptLead1	0xd90e	Compiler/OptLib.HC#L73	src/holyc.zig#L203	0x441fd	yes
+Compiler	CmpOffset2Reg	0xd93e	Compiler/OptLib.HC#L83	src/holyc.zig#L178	0x4413a	yes
+Compiler	OptFixupBinaryOp1	0xd986	Compiler/OptLib.HC#L96			
+Compiler	OptFixupBinaryOp2	0xdc3e	Compiler/OptLib.HC#L182			
+Compiler	OptFixupUnaryOp	0xdc96	Compiler/OptLib.HC#L196			
+Compiler	OptBrZero	0xdd5e	Compiler/OptLib.HC#L230			
+Compiler	OptBrNotZero	0xe11e	Compiler/OptLib.HC#L357			
+Compiler	OptFixSizeOf	0xe4d6	Compiler/OptLib.HC#L484			
+Compiler	CmpRawType	0xe576	Compiler/OptLib.HC#L508	src/holyc.zig#L168	0x440e3	yes
+Compiler	CmpRawTypePointed	0xe59e	Compiler/OptLib.HC#L517	src/holyc.zig#L171	0x440fa	yes
+Compiler	CmpMinTypePointed	0xe5ce	Compiler/OptLib.HC#L528	src/holyc.zig#L175	0x4411c	yes
+Compiler	CmpF1PushPop	0xe616	Compiler/OptLib.HC#L535			
+Compiler	CmpF2PushPop	0xe65e	Compiler/OptLib.HC#L542			
+Compiler	OptMVCompare	0xe6f6	Compiler/OptLib.HC#L562			
+Compiler	PrsAddOp	0xe716	Compiler/PrsExp.HC#L15			
+Compiler	PrsExpression2	0xe906	Compiler/PrsExp.HC#L65			
+Compiler	PrsExpression	0xefc6	Compiler/PrsExp.HC#L264			
+Compiler	PrsSizeOf	0xf14e	Compiler/PrsExp.HC#L303			
+Compiler	PrsOffsetOf	0xf366	Compiler/PrsExp.HC#L353			
+Compiler	PrsFunCall	0xf4be	Compiler/PrsExp.HC#L383			
+Compiler	PrsUnaryTerm	0xfcf6	Compiler/PrsExp.HC#L593			
+Compiler	PrsUnaryModifier	0x10c4e	Compiler/PrsExp.HC#L960			
+Compiler	LexExpression2Bin	0x114b6	Compiler/PrsExp.HC#L1117			
+Compiler	IsLexExpression2Bin	0x1154e	Compiler/PrsExp.HC#L1135			
+Compiler	LexExpressionI64	0x1157e	Compiler/PrsExp.HC#L1140			
+Compiler	LexExpressionF64	0x115d6	Compiler/PrsExp.HC#L1154			
+Compiler	LexExpression	0x1162e	Compiler/PrsExp.HC#L1168			
+Compiler	PrsVarInit	0x1166e	Compiler/PrsVar.HC#L1			
+Compiler	PrsVarInit2	0x11b46	Compiler/PrsVar.HC#L123			
+Compiler	PrsGlblInit	0x11e4e	Compiler/PrsVar.HC#L206			
+Compiler	PrsStaticInit	0x11ec6	Compiler/PrsVar.HC#L215			
+Compiler	PrsArrayDims	0x12006	Compiler/PrsVar.HC#L247			
+Compiler	PrsType	0x1215e	Compiler/PrsVar.HC#L285			
+Compiler	PrsDotDotDot	0x124c6	Compiler/PrsVar.HC#L373			
+Compiler	PrsVarLst	0x125de	Compiler/PrsVar.HC#L408			
+Compiler	Option	0x13076	Compiler/CMisc.HC#L1			
+Compiler	GetOption	0x130a6	Compiler/CMisc.HC#L6			
+Compiler	_LAST_FUN	0x130d6	Compiler/CMisc.HC#L12			
+Compiler	PassTrace	0x13127	Compiler/CMisc.HC#L50			
+Compiler	Trace	0x1317f	Compiler/CMisc.HC#L58			
+Compiler	Echo	0x13197	Compiler/CMisc.HC#L63			
+Compiler	StreamPrint	0x131af	Compiler/CMisc.HC#L68			
+Compiler	StreamDir	0x13257	Compiler/CMisc.HC#L82			
+Compiler	LexD2I32	0x132a7	Compiler/CMisc.HC#L91			
+Compiler	LexD3I32	0x1334f	Compiler/CMisc.HC#L107			
+Compiler	CmdLinePmt	0x1342f	Compiler/CMisc.HC#L127			
+Compiler	LexStmt2Bin	0x13667	Compiler/CMain.HC#L1			
+Compiler	CmpJoin	0x137af	Compiler/CMain.HC#L35			
+Compiler	CmpBuf	0x13e27	Compiler/CMain.HC#L157			
+Compiler	CmpFixUpJITAsm	0x13edf	Compiler/CMain.HC#L174			
+Compiler	CmpFixUpAOTAsm	0x14377	Compiler/CMain.HC#L302			
+Compiler	Cmp	0x14767	Compiler/CMain.HC#L419			
+Compiler	ExePutS	0x14cff	Compiler/CMain.HC#L571			
+Compiler	ExePrint	0x14e97	Compiler/CMain.HC#L605			
+Compiler	ExeFile	0x14ee7	Compiler/CMain.HC#L614			
+Compiler	RunFile	0x14f67	Compiler/CMain.HC#L625			
+Compiler	ExePutS2	0x14f97	Compiler/CMain.HC#L631			
+Compiler	ExePrint2	0x1505f	Compiler/CMain.HC#L648			
+Compiler	ExeFile2	0x150a7	Compiler/CMain.HC#L657			
+Compiler	RunFile2	0x1511f	Compiler/CMain.HC#L667			
+Compiler	StreamExePrint	0x1514f	Compiler/CMain.HC#L673			
+Compiler	CInit	0x1523f	Compiler/CMain.HC#L691			
+Compiler	PrsClass	0x1528f	Compiler/PrsStmt.HC#L1			
+Compiler	PrsFunJoin	0x154df	Compiler/PrsStmt.HC#L62			
+Compiler	PrsFun	0x15797	Compiler/PrsStmt.HC#L140			
+Compiler	PrsGlblVarLst	0x15b6f	Compiler/PrsStmt.HC#L209			
+Compiler	PrsIf	0x16537	Compiler/PrsStmt.HC#L459			
+Compiler	PrsWhile	0x16667	Compiler/PrsStmt.HC#L486			
+Compiler	PrsDoWhile	0x16757	Compiler/PrsStmt.HC#L506			
+Compiler	PrsFor	0x16897	Compiler/PrsStmt.HC#L529			
+Compiler	PrsSwitch	0x169ff	Compiler/PrsStmt.HC#L578			
+Compiler	PrsNoWarn	0x1731f	Compiler/PrsStmt.HC#L791			
+Compiler	PrsStreamBlk	0x173b7	Compiler/PrsStmt.HC#L805			
+Compiler	PrsTryBlk	0x17577	Compiler/PrsStmt.HC#L842			
+Compiler	PrsStmt	0x17837	Compiler/PrsStmt.HC#L904			
+Compiler	OptPass012	0x18477	Compiler/OptPass012.HC#L23			
+Compiler	OptPass3	0x1ac8f	Compiler/OptPass3.HC#L1			
+Compiler	OptIC4	0x1c3b7	Compiler/OptPass4.HC#L1			
+Compiler	OptPass4	0x1c837	Compiler/OptPass4.HC#L133			
+Compiler	OptPass5	0x1d73f	Compiler/OptPass5.HC#L1			
+Compiler	OptIC6	0x1da7f	Compiler/OptPass6.HC#L1			
+Compiler	OptPass6Lag	0x1db97	Compiler/OptPass6.HC#L28			
+Compiler	OptPass6	0x1dd8f	Compiler/OptPass6.HC#L96			
+Compiler	ICU8	0x1e15f	Compiler/BackLib.HC#L17	src/holyc.zig#L211	0x44220	yes
+Compiler	ICRex	0x1e18f	Compiler/BackLib.HC#L22	src/holyc.zig#L226	0x44286	yes
+Compiler	ICOpSizeRex	0x1e1bf	Compiler/BackLib.HC#L28	src/holyc.zig#L229	0x4429f	yes
+Compiler	ICU16	0x1e207	Compiler/BackLib.HC#L35	src/holyc.zig#L214	0x44234	yes
+Compiler	ICU24	0x1e237	Compiler/BackLib.HC#L41	src/holyc.zig#L217	0x44249	yes
+Compiler	ICU32	0x1e267	Compiler/BackLib.HC#L47	src/holyc.zig#L220	0x4425d	yes
+Compiler	ICU64	0x1e297	Compiler/BackLib.HC#L53	src/holyc.zig#L223	0x44271	yes
+Compiler	ICAddRSP	0x1e2c7	Compiler/BackLib.HC#L59			
+Compiler	ICModr1	0x1e58f	Compiler/BackLib.HC#L136	src/holyc.zig#L256	0x443c2	yes
+Compiler	ICModr2	0x1e847	Compiler/BackLib.HC#L214			
+Compiler	ICSlashOp	0x1e937	Compiler/BackLib.HC#L282			
+Compiler	ICPush	0x1eabf	Compiler/BackLib.HC#L312			
+Compiler	ICPushRegs	0x1ec3f	Compiler/BackLib.HC#L350	src/holyc.zig#L233	0x442b7	yes
+Compiler	ICPop	0x1ec97	Compiler/BackLib.HC#L363			
+Compiler	ICPopRegs	0x1ed9f	Compiler/BackLib.HC#L391	src/holyc.zig#L239	0x44300	yes
+Compiler	ICZero	0x1edf7	Compiler/BackLib.HC#L404	src/holyc.zig#L248	0x4434f	yes
+Compiler	ICTest	0x1ee57	Compiler/BackLib.HC#L413	src/holyc.zig#L251	0x44392	yes
+Compiler	ICBuiltInFloatConst	0x1eea7	Compiler/BackLib.HC#L423			
+Compiler	ICMov	0x1ef67	Compiler/BackLib.HC#L445			
+Compiler	ICLea	0x1fa47	Compiler/BackLib.HC#L661			
+Compiler	ICDeref	0x1fbc7	Compiler/BackLib.HC#L693			
+Compiler	CmpNoteFloatOp	0x1fc77	Compiler/BackFA.HC#L6			
+Compiler	CmpSetFloatOpPushPop	0x1fe97	Compiler/BackFA.HC#L62			
+Compiler	ICCopyTemplate	0x1ff07	Compiler/BackFA.HC#L77			
+Compiler	ICFCvt	0x2013f	Compiler/BackFA.HC#L123			
+Compiler	ICFCvt2	0x202a7	Compiler/BackFA.HC#L169			
+Compiler	ICFUnaryMinus	0x203b7	Compiler/BackFA.HC#L194			
+Compiler	ICFMod	0x20567	Compiler/BackFA.HC#L242			
+Compiler	ICFPow	0x2066f	Compiler/BackFA.HC#L266			
+Compiler	ICFOp	0x20927	Compiler/BackFA.HC#L339			
+Compiler	ICFCmp	0x21077	Compiler/BackFA.HC#L519			
+Compiler	ICFModEqu	0x211b7	Compiler/BackFA.HC#L549			
+Compiler	ICFOpEqu	0x214e7	Compiler/BackFB.HC#L1			
+Compiler	ICFCmpAndBranch	0x21f47	Compiler/BackFB.HC#L226			
+Compiler	ICFMul	0x227ff	Compiler/BackFB.HC#L488			
+Compiler	ICFDiv	0x2290f	Compiler/BackFB.HC#L504			
+Compiler	ICFAdd	0x229af	Compiler/BackFB.HC#L515			
+Compiler	ICFSub	0x22ba7	Compiler/BackFB.HC#L551			
+Compiler	ICFPreIncDec	0x22cc7	Compiler/BackFB.HC#L573			
+Compiler	ICFPostIncDec	0x22de7	Compiler/BackFB.HC#L593			
+Compiler	ICFTemplateFun	0x22f4f	Compiler/BackFB.HC#L617			
+Compiler	ICAddEct	0x22fff	Compiler/BackA.HC#L1			
+Compiler	ICAddSubEctImm	0x232bf	Compiler/BackA.HC#L56			
+Compiler	ICSub	0x237e7	Compiler/BackA.HC#L166			
+Compiler	ICMul	0x23af7	Compiler/BackA.HC#L224			
+Compiler	ICMulEqu	0x23d9f	Compiler/BackA.HC#L285			
+Compiler	ICDiv	0x24147	Compiler/BackA.HC#L355			
+Compiler	ICDivEqu	0x241ff	Compiler/BackA.HC#L372			
+Compiler	ICMod	0x2446f	Compiler/BackA.HC#L425			
+Compiler	ICAddSubEctEqu	0x24527	Compiler/BackA.HC#L442			
+Compiler	ICShift	0x24b57	Compiler/BackA.HC#L573			
+Compiler	ICShiftEqu	0x24cc7	Compiler/BackA.HC#L603			
+Compiler	ICUnaries	0x24f3f	Compiler/BackB.HC#L1			
+Compiler	ICNot	0x24fb7	Compiler/BackB.HC#L10			
+Compiler	ICAndAnd	0x250af	Compiler/BackB.HC#L30			
+Compiler	ICOrOr	0x2518f	Compiler/BackB.HC#L51			
+Compiler	ICXorXor	0x2527f	Compiler/BackB.HC#L75			
+Compiler	ICCmp	0x2536f	Compiler/BackB.HC#L102			
+Compiler	ICBitOps	0x2576f	Compiler/BackB.HC#L202			
+Compiler	ICToUpper	0x25a67	Compiler/BackB.HC#L266			
+Compiler	ICToI64	0x25ad7	Compiler/BackB.HC#L277			
+Compiler	ICToF64	0x25b17	Compiler/BackB.HC#L283			
+Compiler	ICToBool	0x25b57	Compiler/BackB.HC#L289			
+Compiler	ICPreIncDec	0x25bc7	Compiler/BackB.HC#L304			
+Compiler	ICPostIncDec	0x25daf	Compiler/BackB.HC#L345			
+Compiler	ICDerefPostIncDec	0x25faf	Compiler/BackB.HC#L384			
+Compiler	ICAssignPostIncDec	0x261a7	Compiler/BackB.HC#L429			
+Compiler	ICCmpAndBranch	0x263b7	Compiler/BackB.HC#L468			
+Compiler	ICTestAndBranch	0x26ac7	Compiler/BackB.HC#L640			
+Compiler	ICFlagBranch	0x26c9f	Compiler/BackB.HC#L688			
+Compiler	ICAndBranch	0x26daf	Compiler/BackC.HC#L1			
+Compiler	ICAssign	0x273f7	Compiler/BackC.HC#L159			
+Compiler	ICBrBitOps	0x276a7	Compiler/BackC.HC#L208			
+Compiler	ICQueInit	0x27cef	Compiler/BackC.HC#L340			
+Compiler	ICQueIns	0x27d6f	Compiler/BackC.HC#L354			
+Compiler	ICQueInsRev	0x27e7f	Compiler/BackC.HC#L378			
+Compiler	ICQueRem	0x27f8f	Compiler/BackC.HC#L402			
+Compiler	ICMinMax	0x28027	Compiler/BackC.HC#L418			
+Compiler	ICSqr	0x281bf	Compiler/BackC.HC#L456			
+Compiler	ICModU64	0x2820f	Compiler/BackC.HC#L463			
+Compiler	ICSwap	0x28327	Compiler/BackC.HC#L490			
+Compiler	ICAndEqu	0x2858f	Compiler/BackC.HC#L539			
+Compiler	ICOrEqu	0x2868f	Compiler/BackC.HC#L560			
+Compiler	ICXorEqu	0x2878f	Compiler/BackC.HC#L581			
+Compiler	ICSwitch	0x2887f	Compiler/BackC.HC#L602			
+Compiler	ICLocalVarInit	0x28f07	Compiler/BackC.HC#L761			
+Compiler	OptPass789A	0x28f7f	Compiler/OptPass789A.HC#L1			

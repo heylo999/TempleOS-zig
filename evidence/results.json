@@ -1,0 +1,229 @@
+{
+  "iso_sha256": "9b9bdf8baf47328fb859e7ea36dc97cf44ef05a138c5a375a774674d45230db1",
+  "observations": {
+    "reference": {
+      "sampled_run_levels": [
+        "0x0",
+        "0xff",
+        "0x3ff",
+        "0x7ff",
+        "0xfff",
+        "0x1fff",
+        "0x3fff",
+        "0xffff",
+        "0x1ffff",
+        "0x19ffff"
+      ],
+      "mouse_xy": [
+        [
+          320,
+          240
+        ],
+        [
+          285,
+          240
+        ]
+      ],
+      "audio": {
+        "frames": 74479,
+        "rising_edges_in_400ms": 174,
+        "first_400ms_sha256": "812a2d80bf399cb9cb485aaa5f645d9a65210d6a9c9e785bdc24f66020ea4c76"
+      },
+      "memory": [
+        "0x50a000",
+        "0x1ffdffff",
+        "0x200000",
+        "0x10100000000",
+        "0x80800",
+        "0x404",
+        "0x3",
+        "0x102000",
+        "0x506000",
+        "0x509000"
+      ]
+    },
+    "port": {
+      "sampled_run_levels": [
+        "0x0",
+        "0xf",
+        "0x3ff",
+        "0x7ff",
+        "0xfff",
+        "0x1fff",
+        "0x3fff",
+        "0x1ffff",
+        "0x19ffff"
+      ],
+      "mouse_xy": [
+        [
+          320,
+          240
+        ],
+        [
+          285,
+          240
+        ]
+      ],
+      "audio": {
+        "frames": 74530,
+        "rising_edges_in_400ms": 174,
+        "first_400ms_sha256": "812a2d80bf399cb9cb485aaa5f645d9a65210d6a9c9e785bdc24f66020ea4c76"
+      },
+      "memory": [
+        "0x50a000",
+        "0x1ffdffff",
+        "0x200000",
+        "0x10100000000",
+        "0x80800",
+        "0x404",
+        "0x3",
+        "0x102000",
+        "0x506000",
+        "0x509000"
+      ]
+    }
+  },
+  "pixels": {
+    "boot": {
+      "full_frame_differing": 0,
+      "compared_static": 307200,
+      "changed_static_regions": 0
+    },
+    "desktop": {
+      "full_frame_differing": 649,
+      "compared_static": 60480,
+      "changed_static_regions": 0
+    },
+    "shell": {
+      "full_frame_differing": 1403,
+      "compared_static": 43776,
+      "changed_static_regions": 0
+    },
+    "holyc": {
+      "full_frame_differing": 890,
+      "compared_static": 6016,
+      "changed_static_regions": 0
+    },
+    "tone": {
+      "full_frame_differing": 2093,
+      "compared_static": 2432,
+      "changed_static_regions": 0
+    },
+    "file": {
+      "full_frame_differing": 2214,
+      "compared_static": 6080,
+      "changed_static_regions": 0
+    },
+    "archive": {
+      "full_frame_differing": 1293,
+      "compared_static": 6016,
+      "changed_static_regions": 0
+    },
+    "game": {
+      "full_frame_differing": 648,
+      "compared_static": 96000,
+      "changed_static_regions": 0
+    },
+    "move": {
+      "full_frame_differing": 1150,
+      "compared_static": 96000,
+      "changed_static_regions": 0
+    },
+    "logic": {
+      "full_frame_differing": 693,
+      "compared_static": 15104,
+      "changed_static_regions": 0
+    },
+    "gate": {
+      "full_frame_differing": 653,
+      "compared_static": 19968,
+      "changed_static_regions": 0
+    }
+  },
+  "trace": {
+    "protected_mode_entry": true,
+    "translated": [
+      "_start",
+      "choose",
+      "init64",
+      "zig_ArcCompressBuf",
+      "zig_ArcDetermineCompressionType",
+      "zig_ArcExpandBuf",
+      "zig_ArcFinishCompression",
+      "zig_BlkPoolAdd",
+      "zig_CFileNameTo",
+      "zig_CmpMinTypePointed",
+      "zig_CmpOffset2Reg",
+      "zig_CmpRawType",
+      "zig_CmpRawTypePointed",
+      "zig_DirEntryCompareClus",
+      "zig_DirEntryCompareName",
+      "zig_DskCacheAdd",
+      "zig_DskCacheInvalidate2",
+      "zig_DskCacheQueRem",
+      "zig_FileAttr",
+      "zig_FileExtDot",
+      "zig_FileExtRem",
+      "zig_FileNameChk",
+      "zig_GridInit",
+      "zig_ICModr1",
+      "zig_ICOpSizeRex",
+      "zig_ICPopRegs",
+      "zig_ICPushRegs",
+      "zig_ICRex",
+      "zig_ICTest",
+      "zig_ICU16",
+      "zig_ICU24",
+      "zig_ICU32",
+      "zig_ICU64",
+      "zig_ICU8",
+      "zig_ICZero",
+      "zig_IntEntryGet",
+      "zig_IntEntrySet",
+      "zig_IntsInit",
+      "zig_IsDotC",
+      "zig_IsDotZ",
+      "zig_LoadPass2",
+      "zig_MemPagAlloc",
+      "zig_MemPagFree",
+      "zig_MemPageTable",
+      "zig_MemberClassBaseFind",
+      "zig_MemberFind",
+      "zig_MsInit",
+      "zig_MsUpdate",
+      "zig_OptClassFwd",
+      "zig_OptLabelFwd",
+      "zig_OptLag",
+      "zig_OptLag1",
+      "zig_OptLag2",
+      "zig_OptLead1",
+      "zig_OptSetNOP1",
+      "zig_OptSetNOP2",
+      "zig_PrsKeyWord",
+      "zig_PrsPop",
+      "zig_PrsPop2",
+      "zig_PrsPopDeref",
+      "zig_PrsPush",
+      "zig_PrsPush2",
+      "zig_RCache",
+      "zig_RawPutChar",
+      "zig_ScanCode2Char",
+      "zig_Snd",
+      "zig_SysGrInit",
+      "zig_TaskQueIns",
+      "zig_TaskQueInsChild",
+      "zig_TaskQueRem",
+      "zig__ARC_ENTRY_GET"
+    ],
+    "not_seen_separately": [
+      "zig_BlkPoolInit",
+      "zig_Char2ScanCode",
+      "zig_DskCacheFind",
+      "zig_DskCacheHash",
+      "zig_DskCacheQueIns",
+      "zig_MemberMetaData",
+      "zig_MemberMetaFind"
+    ]
+  },
+  "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)"
+}
