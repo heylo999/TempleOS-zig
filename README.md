@@ -1,5 +1,5 @@
 # TempleOS 5.030 · partial Zig port
-![TempleOS-zig screenshot](reference/tzig1.png)
+![TempleOS-zig screenshot](evidence/port/shell.png)
 
 This live DVD boots the original TempleOS environment with freestanding Zig code in its startup, kernel and HolyC compiler. **The rewrite is incomplete.** It uses Terry A. Davis’s original kernel and compiler binaries and all of the original HolyC applications. Both the Zig code and the retained components execute in the guest. The release image is a required build input and is included for offline builds.
 
